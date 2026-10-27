@@ -1,0 +1,542 @@
+[
+  {
+    "Name": "Aurora",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "56",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "aurora.png"
+  },
+  {
+    "Name": "Ben Ali Gator",
+    "Group": "Fantasia",
+    "Franchise": "Fantasia",
+    "Bag#": "18",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "ben_ali_gator.png"
+  },
+  {
+    "Name": "Bernard",
+    "Group": "The Rescuers",
+    "Franchise": "The Rescuers",
+    "Bag#": "12",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "bernard.png"
+  },
+  {
+    "Name": "Bernie",
+    "Group": "Elemental",
+    "Franchise": "Elemental",
+    "Bag#": "23",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "bernie.png"
+  },
+  {
+    "Name": "Bloat",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "32",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "bloat.png"
+  },
+  {
+    "Name": "Bubbles",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "28",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "bubbles.png"
+  },
+  {
+    "Name": "Charlotte",
+    "Group": "The Princes and the Frog",
+    "Franchise": "The Princes and the Frog",
+    "Bag#": "45",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "charlotte.png"
+  },
+  {
+    "Name": "Cheshire Cat",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "58",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "cheshire_cat.png"
+  },
+  {
+    "Name": "Clod",
+    "Group": "Elemental",
+    "Franchise": "Elemental",
+    "Bag#": "25",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "clod.png"
+  },
+  {
+    "Name": "Cubby",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "41",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "cubby.png"
+  },
+  {
+    "Name": "Darla",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "27",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "darla.png"
+  },
+  {
+    "Name": "Eli Big Daddy",
+    "Group": "The Princess and the Frog",
+    "Franchise": "The Princess and the Frog",
+    "Bag#": "48",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "eli_big_daddy.png"
+  },
+  {
+    "Name": "Ember Lumen",
+    "Group": "Elemental",
+    "Franchise": "Elemental",
+    "Bag#": "22",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "ember_lumen.png"
+  },
+  {
+    "Name": "Flynn Rider",
+    "Group": "Tangled",
+    "Franchise": "Tangled",
+    "Bag#": "33",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "flynn_rider.png"
+  },
+  {
+    "Name": "Fru Fru",
+    "Group": "Zootopia+",
+    "Franchise": "Zootopia+",
+    "Bag#": "05",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "fru_fru.png"
+  },
+  {
+    "Name": "Gale",
+    "Group": "Elemental",
+    "Franchise": "Elemental",
+    "Bag#": "24",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "gale.png"
+  },
+  {
+    "Name": "Genie",
+    "Group": "Limited Edition",
+    "Franchise": "",
+    "Bag#": "",
+    "Rarity": "Limited Edition",
+    "Notes": "",
+    "image_name": "genie.png"
+  },
+  {
+    "Name": "Gill",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "29",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "gill.png"
+  },
+  {
+    "Name": "Gurgle",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "31",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "gurgle.png"
+  },
+  {
+    "Name": "Hook Hand",
+    "Group": "Tangled",
+    "Franchise": "Tangled",
+    "Bag#": "37",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "hook_hand.png"
+  },
+  {
+    "Name": "Hyacinth Hippo",
+    "Group": "Fantasia",
+    "Franchise": "Fantasia",
+    "Bag#": "19",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "hyacinth_hippo.png"
+  },
+  {
+    "Name": "John",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "42",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "john.png"
+  },
+  {
+    "Name": "Judy Hopps",
+    "Group": "Zootopia+",
+    "Franchise": "Zootopia+",
+    "Bag#": "01",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "judy_hopps.png"
+  },
+  {
+    "Name": "Madame Medusa",
+    "Group": "The Rescuers",
+    "Franchise": "The Rescuers",
+    "Bag#": "",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "madame_medusa.png"
+  },
+  {
+    "Name": "Madame Upanova",
+    "Group": "Fantasia",
+    "Franchise": "Fantasia",
+    "Bag#": "20",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "madame_upanova.png"
+  },
+  {
+    "Name": "Mama Odie",
+    "Group": "The Princess and the Frog",
+    "Franchise": "The Princess and the Frog",
+    "Bag#": "46",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "mama_odie.png"
+  },
+  {
+    "Name": "Marie",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "52",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "marie.png"
+  },
+  {
+    "Name": "Maximus",
+    "Group": "Tangled",
+    "Franchise": "Tangled",
+    "Bag#": "35",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "maximus.png"
+  },
+  {
+    "Name": "Michael",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "michael.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "49",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "mickey_mouse.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "50",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "minnie_mouse.png"
+  },
+  {
+    "Name": "Miss Bianca",
+    "Group": "The Rescuers",
+    "Franchise": "The Rescuers",
+    "Bag#": "11",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "miss_bianca.png"
+  },
+  {
+    "Name": "Nemo",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "26",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "nemo.png"
+  },
+  {
+    "Name": "Nick",
+    "Group": "Zootopia+",
+    "Franchise": "Zootopia+",
+    "Bag#": "02",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "nick.png"
+  },
+  {
+    "Name": "Olaf",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "57",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "olaf.png"
+  },
+  {
+    "Name": "Orville",
+    "Group": "The Rescuers",
+    "Franchise": "The Rescuers",
+    "Bag#": "14",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "orville.png"
+  },
+  {
+    "Name": "Patch",
+    "Group": "101 Dalmations",
+    "Franchise": "101 Dalmations",
+    "Bag#": "09",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "patch.png"
+  },
+  {
+    "Name": "Peach",
+    "Group": "Finding Nemo",
+    "Franchise": "Finding Nemo",
+    "Bag#": "30",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "peach.png"
+  },
+  {
+    "Name": "Penny (Girl)",
+    "Group": "The Rescuers",
+    "Franchise": "The Rescuers",
+    "Bag#": "13",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "penny_girl.png"
+  },
+  {
+    "Name": "Penny ( 101 Dalmations )",
+    "Group": "101 Dalmations",
+    "Franchise": "101 Dalmations",
+    "Bag#": "06",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "penny_101_dalmations.png"
+  },
+  {
+    "Name": "Pepita",
+    "Group": "Limited Edition",
+    "Franchise": "",
+    "Bag#": "",
+    "Rarity": "Limited Edition",
+    "Notes": "",
+    "image_name": "pepita.png"
+  },
+  {
+    "Name": "Perdita",
+    "Group": "101 Dalmations",
+    "Franchise": "101 Dalmations",
+    "Bag#": "08",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "perdita.png"
+  },
+  {
+    "Name": "Peter Pan",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "39",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "peter_pan.png"
+  },
+  {
+    "Name": "Peter Pegasus",
+    "Group": "Fantasia",
+    "Franchise": "Fantasia",
+    "Bag#": "17",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "peter_pegasus.png"
+  },
+  {
+    "Name": "Pongo",
+    "Group": "101 Dalmations",
+    "Franchise": "101 Dalmations",
+    "Bag#": "07",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "pongo.png"
+  },
+  {
+    "Name": "Prince Naveen",
+    "Group": "The Princess and the Frog",
+    "Franchise": "The Princess and the Frog",
+    "Bag#": "47",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "prince_naveen.png"
+  },
+  {
+    "Name": "Priscilla",
+    "Group": "Zootopia+",
+    "Franchise": "Zootopia+",
+    "Bag#": "03",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "priscilla.png"
+  },
+  {
+    "Name": "Rapunzel",
+    "Group": "Tangled",
+    "Franchise": "Tangled",
+    "Bag#": "34",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "rapunzel.png"
+  },
+  {
+    "Name": "Rolly",
+    "Group": "101 Dalmations",
+    "Franchise": "101 Dalmations",
+    "Bag#": "10",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "rolly.png"
+  },
+  {
+    "Name": "Slightly",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "43",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "slightly.png"
+  },
+  {
+    "Name": "Sorcerer Mickey",
+    "Group": "Fantasia",
+    "Franchise": "Fantasia",
+    "Bag#": "16",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "sorcerer_mickey.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "51",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "stitch.png"
+  },
+  {
+    "Name": "Stu Hopps",
+    "Group": "Zootopia",
+    "Franchise": "Zootopia",
+    "Bag#": "04",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "stu_hopps.png"
+  },
+  {
+    "Name": "Tiana",
+    "Group": "The Princess and the Frog",
+    "Franchise": "The Princess and the Frog",
+    "Bag#": "44",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tiana.png"
+  },
+  {
+    "Name": "Tigger",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "55",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "tigger.png"
+  },
+  {
+    "Name": "Tinker Bell",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "54",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "tinker_bell.png"
+  },
+  {
+    "Name": "Tootles",
+    "Group": "Peter Pan",
+    "Franchise": "Peter Pan",
+    "Bag#": "38",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tootles.png"
+  },
+  {
+    "Name": "Ulf",
+    "Group": "Tangled",
+    "Franchise": "Tangled",
+    "Bag#": "36",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "ulf.png"
+  },
+  {
+    "Name": "Wade Ripple",
+    "Group": "Elemental",
+    "Franchise": "Elemental",
+    "Bag#": "21",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "wade_ripple.png"
+  },
+  {
+    "Name": "Winnie the Pooh",
+    "Group": "Special Edition",
+    "Franchise": "",
+    "Bag#": "53",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "winnie_the_pooh.png"
+  }
+]
