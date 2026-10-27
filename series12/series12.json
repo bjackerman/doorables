@@ -1,0 +1,587 @@
+[
+  {
+    "Name": "Agustin Madrigal",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "17",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "agustin_madrigal.png"
+  },
+  {
+    "Name": "Alice",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "24",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "alice.png"
+  },
+  {
+    "Name": "Alma Madrigal",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "14",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "alma_madrigal.png"
+  },
+  {
+    "Name": "Andy",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "04",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "andy.png"
+  },
+  {
+    "Name": "Aurora",
+    "Group": "Princess",
+    "Franchise": "Sleeping Beauty",
+    "Bag#": "33",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "aurora.png"
+  },
+  {
+    "Name": "Barley Lightfoot",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "08",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "barley_lightfoot.png"
+  },
+  {
+    "Name": "Basil",
+    "Group": "The Great Mouse Detective",
+    "Franchise": "The Great Mouse Detective",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "basil.png"
+  },
+  {
+    "Name": "Belle",
+    "Group": "Princess",
+    "Franchise": "Beauty and the Beast",
+    "Bag#": "31",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "belle.png"
+  },
+  {
+    "Name": "Blazey",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "blazey.png"
+  },
+  {
+    "Name": "Bonnie",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "01",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "bonnie.png"
+  },
+  {
+    "Name": "Bruno",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "16",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "bruno.png"
+  },
+  {
+    "Name": "Chief Benja",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "20",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "chief_benja.png"
+  },
+  {
+    "Name": "Chuckles The Clown",
+    "Group": "Toy Story 3",
+    "Franchise": "Toy Story",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "chuckles_the_clown.png"
+  },
+  {
+    "Name": "Cinderella",
+    "Group": "Princess",
+    "Franchise": "Cinderella",
+    "Bag#": "32",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "cinderella.png"
+  },
+  {
+    "Name": "Cinderella",
+    "Group": "Cinderella",
+    "Franchise": "Cinderella",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "cinderella_ex.png"
+  },
+  {
+    "Name": "Clopin",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "39",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "clopin.png"
+  },
+  {
+    "Name": "Dodo",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "28",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "dodo.png"
+  },
+  {
+    "Name": "Doorknob",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "25",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "doorknob.png"
+  },
+  {
+    "Name": "Dormouse",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "29",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "dormouse.png"
+  },
+  {
+    "Name": "Dumbo",
+    "Group": "8-Bit",
+    "Franchise": "Dumbo",
+    "Bag#": "44",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "dumbo.png"
+  },
+  {
+    "Name": "Esmeralda",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "37",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "esmeralda.png"
+  },
+  {
+    "Name": "Felix Madrigal",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "15",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "felix_madrigal.png"
+  },
+  {
+    "Name": "Fidget",
+    "Group": "The Great Mouse Detective",
+    "Franchise": "The Great Mouse Detective",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "fidget.png"
+  },
+  {
+    "Name": "Fix it Felix Jr.",
+    "Group": "Limited Edition",
+    "Franchise": "Wreck it Ralph",
+    "Bag#": "50",
+    "Rarity": "Limited Edition",
+    "Notes": "Coin [Fix it Felix Coin S12 I]",
+    "image_name": "fix_it_felix_jr.png"
+  },
+  {
+    "Name": "Hugo",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "40",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "hugo.png"
+  },
+  {
+    "Name": "Iandore Lightfoot",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "07",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "iandore_lightfoot.png"
+  },
+  {
+    "Name": "Isabela Madrigal",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "13",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "isabela_madrigal.png"
+  },
+  {
+    "Name": "Jasmine",
+    "Group": "Princess",
+    "Franchise": "Aladdin",
+    "Bag#": "35",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "jasmine.png"
+  },
+  {
+    "Name": "Laurel Lightfoot",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "10",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "laurel_lightfoot.png"
+  },
+  {
+    "Name": "Laverne",
+    "Group": "The Hunch Back of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "laverne.png"
+  },
+  {
+    "Name": "Lilo",
+    "Group": "Lilo & Stitch",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "lilo.png"
+  },
+  {
+    "Name": "Mertle Edmonds",
+    "Group": "Lilo & Stitch",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "mertle_edmonds.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "8-Bit",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "41",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "mickey_mouse.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "8-Bit",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "42",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "minnie_mouse.png"
+  },
+  {
+    "Name": "Mr. Pricklepants",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "02",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "mr_pricklepants.png"
+  },
+  {
+    "Name": "Mufasa",
+    "Group": "The Lion King",
+    "Franchise": "The Lion King",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "mufasa.png"
+  },
+  {
+    "Name": "Nina Mirabel",
+    "Group": "Encanto",
+    "Franchise": "Encanto",
+    "Bag#": "12",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "nina_mirabel.png"
+  },
+  {
+    "Name": "Noi",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "22",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "noi.png"
+  },
+  {
+    "Name": "Olivia",
+    "Group": "The Great Mouse Detective",
+    "Franchise": "The Great Mouse Detective",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "olivia.png"
+  },
+  {
+    "Name": "Phoebus",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "38",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "phoebus.png"
+  },
+  {
+    "Name": "Princess Namaari",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "21",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "princess_namaari.png"
+  },
+  {
+    "Name": "Princess Vanellope",
+    "Group": "Limited Edition",
+    "Franchise": "Wreck it Ralph",
+    "Bag#": "49",
+    "Rarity": "Limited Edition",
+    "Notes": "Coin [Vanellope S12 SE Coin]",
+    "image_name": "princess_vanellope.png"
+  },
+  {
+    "Name": "Quasimodo",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "36",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "quasimodo.png"
+  },
+  {
+    "Name": "Rafiki",
+    "Group": "The Lion King",
+    "Franchise": "The Lion King",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "rafiki.png"
+  },
+  {
+    "Name": "Rapunzel",
+    "Group": "Princess",
+    "Franchise": "Tangled",
+    "Bag#": "34",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "rapunzel.png"
+  },
+  {
+    "Name": "Raya",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "18",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "raya.png"
+  },
+  {
+    "Name": "RC",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "03",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "rc.png"
+  },
+  {
+    "Name": "Rose",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "26",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "rose.png"
+  },
+  {
+    "Name": "Sisu",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "23",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "sisu.png"
+  },
+  {
+    "Name": "Snow White",
+    "Group": "Snow White",
+    "Franchise": "Snow White",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "snow_white.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "8-Bit",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "43",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "stitch.png"
+  },
+  {
+    "Name": "Stretch",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "05",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "stretch.png"
+  },
+  {
+    "Name": "The Maticor",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "09",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "the_maticor.png"
+  },
+  {
+    "Name": "The King",
+    "Group": "Cinderella",
+    "Franchise": "Cinderella",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "the_king.png"
+  },
+  {
+    "Name": "Tiana",
+    "Group": "Princess",
+    "Franchise": "The Frog Prince",
+    "Bag#": "30",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tiana.png"
+  },
+  {
+    "Name": "Tigger",
+    "Group": "8-bit",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "46",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "tigger.png"
+  },
+  {
+    "Name": "Tong",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "tong.png"
+  },
+  {
+    "Name": "Tuk Tuk",
+    "Group": "Raya and the Last Dragon",
+    "Franchise": "Raya and the Last Dragon",
+    "Bag#": "19",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "tuk_tuk.png"
+  },
+  {
+    "Name": "Vanellope",
+    "Group": "8-Bit",
+    "Franchise": "Wreck it Ralph",
+    "Bag#": "47",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "vanellope.png"
+  },
+  {
+    "Name": "Victor",
+    "Group": "The Hunchback of Notre Dame",
+    "Franchise": "The Hunchback of Notre Dame",
+    "Bag#": "EX",
+    "Rarity": "Exclusive",
+    "Notes": "Mega Peek Only @ Target",
+    "image_name": "victor.png"
+  },
+  {
+    "Name": "Walrus",
+    "Group": "Alice in Wonderland",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "27",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "walrus.png"
+  },
+  {
+    "Name": "Wheezy",
+    "Group": "Toy Story",
+    "Franchise": "Toy Story",
+    "Bag#": "06",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "wheezy.png"
+  },
+  {
+    "Name": "Wilden Lightfoot",
+    "Group": "Onward",
+    "Franchise": "Onward",
+    "Bag#": "11",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "wilden_lightfoot.png"
+  },
+  {
+    "Name": "Winnie the Pooh",
+    "Group": "8-Bit",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "45",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "winnie_the_pooh.png"
+  },
+  {
+    "Name": "Wreck it Ralph",
+    "Group": "8-Bit",
+    "Franchise": "Wreck it Ralph",
+    "Bag#": "48",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "wreck_it_ralph.png"
+  }
+]

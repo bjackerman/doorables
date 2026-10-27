@@ -1,0 +1,452 @@
+[
+  {
+    "Name": "Alice",
+    "Group": "Perfect Prizes",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "alice.png"
+  },
+  {
+    "Name": "Alien",
+    "Group": "Amazing Amusements",
+    "Franchise": "Toy Story",
+    "Bag#": "30",
+    "Rarity": "Special Edition",
+    "Notes": "Glow in the dark",
+    "image_name": "alien.png"
+  },
+  {
+    "Name": "Angel",
+    "Group": "Amazing Amusements",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "24",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "angel.png"
+  },
+  {
+    "Name": "Ariel",
+    "Group": "Amazing Amusements",
+    "Franchise": "The Little Mermaid",
+    "Bag#": "21",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "ariel.png"
+  },
+  {
+    "Name": "Belle",
+    "Group": "Amazing Amusements",
+    "Franchise": "Beauty and the Beast",
+    "Bag#": "26",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "belle.png"
+  },
+  {
+    "Name": "Bunny",
+    "Group": "All Fun & Games",
+    "Franchise": "Toy Story",
+    "Bag#": "15",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "bunny.png"
+  },
+  {
+    "Name": "Buzz Lightyear",
+    "Group": "Amazing Amusements",
+    "Franchise": "Toy Story",
+    "Bag#": "25",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "buzz_lightyear.png"
+  },
+  {
+    "Name": "Cheshire Cat",
+    "Group": "Festival Foodies",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "50",
+    "Rarity": "Special Edition",
+    "Notes": "Scented",
+    "image_name": "cheshire_cat.png"
+  },
+  {
+    "Name": "Chip",
+    "Group": "Amazing Amusements",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "chip.png"
+  },
+  {
+    "Name": "Cruella De Vil",
+    "Group": "Perfect Prizes",
+    "Franchise": "101 Dalmatians",
+    "Bag#": "33",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "cruella_de_vil.png"
+  },
+  {
+    "Name": "Daisy Duck",
+    "Group": "All Fun & Games",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "12",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "daisy_duck.png"
+  },
+  {
+    "Name": "Dale",
+    "Group": "Amazing Amusements",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "22",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "dale.png"
+  },
+  {
+    "Name": "Donald Duck",
+    "Group": "All Fun & Games",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "18",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "donald_duck.png"
+  },
+  {
+    "Name": "Ducky",
+    "Group": "All Fun & Games",
+    "Franchise": "Toy Story",
+    "Bag#": "14",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "ducky.png"
+  },
+  {
+    "Name": "Eeyore",
+    "Group": "Enchanted Entertainment",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "06",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "eeyore.png"
+  },
+  {
+    "Name": "Elsa",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Frozen",
+    "Bag#": "04",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "elsa.png"
+  },
+  {
+    "Name": "Emile",
+    "Group": "Festival Foodies",
+    "Franchise": "Ratatouille",
+    "Bag#": "46",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "emile.png"
+  },
+  {
+    "Name": "Evil Queen",
+    "Group": "Festival Foodies",
+    "Franchise": "Snow White",
+    "Bag#": "49",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "evil_queen.png"
+  },
+  {
+    "Name": "Finnick",
+    "Group": "Festival Foodies",
+    "Franchise": "Zootopia",
+    "Bag#": "45",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "finnick.png"
+  },
+  {
+    "Name": "Goofy",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "02",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "goofy.png"
+  },
+  {
+    "Name": "Hamm",
+    "Group": "All Fun & Games",
+    "Franchise": "Toy Story",
+    "Bag#": "16",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "hamm.png"
+  },
+  {
+    "Name": "Heimlich",
+    "Group": "Festival Foodies",
+    "Franchise": "A Bug's Life",
+    "Bag#": "47",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "heimlich.png"
+  },
+  {
+    "Name": "Jack Skellington",
+    "Group": "Perfect Prizes",
+    "Franchise": "Nightmare Before Christmas",
+    "Bag#": "38",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "jack_skellington.png"
+  },
+  {
+    "Name": "Jasmine",
+    "Group": "Perfect Prizes",
+    "Franchise": "Aladdin",
+    "Bag#": "40",
+    "Rarity": "Special Edition",
+    "Notes": "Flocked",
+    "image_name": "jasmine.png"
+  },
+  {
+    "Name": "Jessie",
+    "Group": "Perfect Prizes",
+    "Franchise": "Toy Story",
+    "Bag#": "35",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "jessie.png"
+  },
+  {
+    "Name": "Lady",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Lady and the Tramp",
+    "Bag#": "08",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "lady.png"
+  },
+  {
+    "Name": "Leroy",
+    "Group": "Amazing Amusements",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "29",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "leroy.png"
+  },
+  {
+    "Name": "Lotso",
+    "Group": "Amazing Amusements",
+    "Franchise": "Toy Story",
+    "Bag#": "23",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "lotso.png"
+  },
+  {
+    "Name": "Lucifer",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Cinderella",
+    "Bag#": "07",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "lucifer.png"
+  },
+  {
+    "Name": "Luisa",
+    "Group": "All Fun & Games",
+    "Franchise": "Encanto",
+    "Bag#": "19",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "luisa.png"
+  },
+  {
+    "Name": "Mad Hatter",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Alice in Wonderland",
+    "Bag#": "09",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "mad_hatter.png"
+  },
+  {
+    "Name": "Marie",
+    "Group": "Perfect Prizes",
+    "Franchise": "Aristocats",
+    "Bag#": "39",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "marie.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "10",
+    "Rarity": "Limited Edition",
+    "Notes": "Metallic, with ticket",
+    "image_name": "mickey_mouse.png"
+  },
+  {
+    "Name": "Mike Wazowski",
+    "Group": "Festival Foodies",
+    "Franchise": "Monsters Inc.",
+    "Bag#": "48",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "mike_wazowski.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "02",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "minnie_mouse.png"
+  },
+  {
+    "Name": "Olaf",
+    "Group": "Festival Foodies",
+    "Franchise": "Frozen",
+    "Bag#": "44",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "olaf.png"
+  },
+  {
+    "Name": "Oogie Boogie",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Nightmare Before Christmas",
+    "Bag#": "05",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "oogie_boogie.png"
+  },
+  {
+    "Name": "Piglet",
+    "Group": "Perfect Prizes",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "32",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "piglet.png"
+  },
+  {
+    "Name": "Pinocchio",
+    "Group": "All Fun & Games",
+    "Franchise": "Pinocchio",
+    "Bag#": "17",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "pinocchio.png"
+  },
+  {
+    "Name": "Prince Naveen",
+    "Group": "All Fun & Games",
+    "Franchise": "Princess and the Frog",
+    "Bag#": "13",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "prince_naveen.png"
+  },
+  {
+    "Name": "Rapunzel",
+    "Group": "All Fun & Games",
+    "Franchise": "Tangled",
+    "Bag#": "11",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "rapunzel.png"
+  },
+  {
+    "Name": "Remy",
+    "Group": "Festival Foodies",
+    "Franchise": "Ratatouille",
+    "Bag#": "43",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "remy.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "Amazing Amusements",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "27",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "stitch.png"
+  },
+  {
+    "Name": "Sulley",
+    "Group": "Perfect Prizes",
+    "Franchise": "Monsters Inc.",
+    "Bag#": "31",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "sulley.png"
+  },
+  {
+    "Name": "Tiana",
+    "Group": "Festival Foodies",
+    "Franchise": "Princess and the Frog",
+    "Bag#": "42",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tiana.png"
+  },
+  {
+    "Name": "Tigger",
+    "Group": "All Fun & Games",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "20",
+    "Rarity": "Special Edition",
+    "Notes": "Iridescent",
+    "image_name": "tigger.png"
+  },
+  {
+    "Name": "Timothy Mouse",
+    "Group": "Festival Foodies",
+    "Franchise": "Dumbo",
+    "Bag#": "41",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "timothy_mouse.png"
+  },
+  {
+    "Name": "Tinker Bell",
+    "Group": "Perfect Prizes",
+    "Franchise": "Peter Pan",
+    "Bag#": "34",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tinker_bell.png"
+  },
+  {
+    "Name": "Tramp",
+    "Group": "Enchanted Entertainers",
+    "Franchise": "Lady and the Tramp",
+    "Bag#": "",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tramp.png"
+  },
+  {
+    "Name": "Winnie the Pooh",
+    "Group": "Perfect Prizes",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "36",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "winnie_the_pooh.png"
+  }
+]

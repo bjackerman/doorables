@@ -1,0 +1,272 @@
+[
+  {
+    "Name": "Alien",
+    "Group": "Fantasy Florals",
+    "Franchise": "Toy Story",
+    "Bag#": "21",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "alien.png"
+  },
+  {
+    "Name": "Angel",
+    "Group": "Fantasy Florals",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "18",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "angel.png"
+  },
+  {
+    "Name": "Ariel",
+    "Group": "Topiary Treasures",
+    "Franchise": "The Little Mermaid",
+    "Bag#": "10",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "ariel.png"
+  },
+  {
+    "Name": "Bambi",
+    "Group": "Topiary Treasures",
+    "Franchise": "Bambi",
+    "Bag#": "09",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "bambi.png"
+  },
+  {
+    "Name": "Daisy Duck",
+    "Group": "Enchanted Blooms",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "03",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "daisy_duck.png"
+  },
+  {
+    "Name": "Dumbo",
+    "Group": "Topiary Treasures",
+    "Franchise": "Dumbo",
+    "Bag#": "14",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "dumbo.png"
+  },
+  {
+    "Name": "Eeyore",
+    "Group": "Enchanted Blooms",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "06",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "eeyore.png"
+  },
+  {
+    "Name": "Fillmore",
+    "Group": "Topiary Treasures",
+    "Franchise": "Cars",
+    "Bag#": "17",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "fillmore.png"
+  },
+  {
+    "Name": "Heimlich",
+    "Group": "Enchanted Blooms",
+    "Franchise": "A Bugs Life",
+    "Bag#": "07",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "heimlich.png"
+  },
+  {
+    "Name": "Isabela",
+    "Group": "Enchanted Blooms",
+    "Franchise": "Encanto",
+    "Bag#": "04",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "isabela.png"
+  },
+  {
+    "Name": "Jack Skellington",
+    "Group": "Fantasy Florals",
+    "Franchise": "Nightmare Before Christmas",
+    "Bag#": "25",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "jack_skellington.png"
+  },
+  {
+    "Name": "Kevin",
+    "Group": "Fantasy Florals",
+    "Franchise": "Up",
+    "Bag#": "27",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "kevin.png"
+  },
+  {
+    "Name": "Lotso",
+    "Group": "Fantasy Florals",
+    "Franchise": "Toy Story",
+    "Bag#": "24",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "lotso.png"
+  },
+  {
+    "Name": "Maleficent",
+    "Group": "Topiary Treasures",
+    "Franchise": "Sleeping Beauty",
+    "Bag#": "29",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "maleficent.png"
+  },
+  {
+    "Name": "Marie",
+    "Group": "Enchanted Blooms",
+    "Franchise": "The Aristocats",
+    "Bag#": "02",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "marie.png"
+  },
+  {
+    "Name": "Mike Wazowski",
+    "Group": "Fantasy Florals",
+    "Franchise": "Monsters Inc.",
+    "Bag#": "20",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "mike_wazowski.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Topiary Treasures",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "08",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "mickey_mouse.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Topiary Treasures",
+    "Franchise": "Mickey and Friends",
+    "Bag#": "12",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "minnie_mouse.png"
+  },
+  {
+    "Name": "Pascal",
+    "Group": "Fantasy Florals",
+    "Franchise": "Tangled",
+    "Bag#": "26",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "pascal.png"
+  },
+  {
+    "Name": "Patch",
+    "Group": "Fantasy Florals",
+    "Franchise": "101 Dalmatians",
+    "Bag#": "22",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "patch.png"
+  },
+  {
+    "Name": "Piglet",
+    "Group": "Fantasy Florals",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "23",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "piglet.png"
+  },
+  {
+    "Name": "Pua",
+    "Group": "Topiary Treasures",
+    "Franchise": "Moana",
+    "Bag#": "13",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "pua.png"
+  },
+  {
+    "Name": "Rapunzel",
+    "Group": "Enchanted Blooms",
+    "Franchise": "Tangled",
+    "Bag#": "28",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "rapunzel.png"
+  },
+  {
+    "Name": "Sally",
+    "Group": "Topiary Treasures",
+    "Franchise": "Nightmare Before Christmas",
+    "Bag#": "11",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "sally.png"
+  },
+  {
+    "Name": "Simba",
+    "Group": "Topiary Treasures",
+    "Franchise": "The Lion King",
+    "Bag#": "16",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "simba.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "Fantasy Florals",
+    "Franchise": "Lilo and Stitch",
+    "Bag#": "30",
+    "Rarity": "Special Edition",
+    "Notes": "",
+    "image_name": "stitch.png"
+  },
+  {
+    "Name": "Te Fiti",
+    "Group": "Topiary Treasures",
+    "Franchise": "Moana",
+    "Bag#": "15",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "image_name": "te_fiti.png"
+  },
+  {
+    "Name": "Tiana",
+    "Group": "Enchanted Blooms",
+    "Franchise": "The Princess and the Frog",
+    "Bag#": "01",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "tiana.png"
+  },
+  {
+    "Name": "Tinker Bell",
+    "Group": "Enchanted Blooms",
+    "Franchise": "Peter Pan",
+    "Bag#": "05",
+    "Rarity": "Rare",
+    "Notes": "",
+    "image_name": "tinker_bell.png"
+  },
+  {
+    "Name": "Winnie the Pooh",
+    "Group": "Fantasy Florals",
+    "Franchise": "Winnie the Pooh",
+    "Bag#": "19",
+    "Rarity": "Common",
+    "Notes": "",
+    "image_name": "winnie_the_pooh.png"
+  }
+]
