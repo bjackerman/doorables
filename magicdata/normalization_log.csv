@@ -1,0 +1,79 @@
+figure_id,field,original,normalized,rule
+Series 16|Eeyore|Enchanted Entertainers|06|Rare,group,Enchanted Entertainment,Enchanted Entertainers,group_alias
+Series 15|Marie|Enchanted Blooms|02|Common,franchise,The Aristocats,Aristocats,franchise_alias
+Series 12|Laverne|The Hunchback of Notre Dame|EX|Exclusive,group,The Hunch Back of Notre Dame,The Hunchback of Notre Dame,group_alias
+Series 12|Tiana|Princess|30|Common,franchise,The Frog Prince,The Princess and the Frog,franchise_alias
+Series 12|Tigger|8-Bit|46|Special Edition,group,8-bit,8-Bit,group_alias
+Series 11|Charlotte|The Princess and the Frog|45|Common,group,The Princes and the Frog,The Princess and the Frog,group_alias
+Series 11|Charlotte|The Princess and the Frog|45|Common,franchise,The Princes and the Frog,The Princess and the Frog,franchise_alias
+Series 11|Patch|101 Dalmatians|09|Ultra Rare,group,101 Dalmations,101 Dalmatians,group_alias
+Series 11|Patch|101 Dalmatians|09|Ultra Rare,franchise,101 Dalmations,101 Dalmatians,franchise_alias
+Series 11|Penny ( 101 Dalmations )|101 Dalmatians|06|Rare,group,101 Dalmations,101 Dalmatians,group_alias
+Series 11|Penny ( 101 Dalmations )|101 Dalmatians|06|Rare,franchise,101 Dalmations,101 Dalmatians,franchise_alias
+Series 11|Perdita|101 Dalmatians|08|Common,group,101 Dalmations,101 Dalmatians,group_alias
+Series 11|Perdita|101 Dalmatians|08|Common,franchise,101 Dalmations,101 Dalmatians,franchise_alias
+Series 11|Pongo|101 Dalmatians|07|Common,group,101 Dalmations,101 Dalmatians,group_alias
+Series 11|Pongo|101 Dalmatians|07|Common,franchise,101 Dalmations,101 Dalmatians,franchise_alias
+Series 11|Rolly|101 Dalmatians|10|Rare,group,101 Dalmations,101 Dalmatians,group_alias
+Series 11|Rolly|101 Dalmatians|10|Rare,franchise,101 Dalmations,101 Dalmatians,franchise_alias
+Let's Go Series 1|Alien|Snowy Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Buzz Lightyear|Tropical Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Chip Waiter|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Clarice Lei|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Clarabelle Cow|International Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Daisy Duck Sunburn|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Daisy Duck|International Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Dale|Camping Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Dale Waiter|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Donald Duck|Amusement Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Donald Duck Captain|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Donald Duck Taxi|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Figaro|International Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Ferdie Drink|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Genie|International Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Goofy Blue Tux|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Goofy Pizza|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Jiminy Cricket|Amusement Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Little Toot Tug|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse|Amusement Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse|Camping Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse Captain|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse|International Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse|Snowy Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Mickey Mouse Tourist|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Minnie Mouse Captain|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Minnie Mouse|International Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Minnie Mouse Liberty|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Morty Ice Cream|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Pete Eating|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Pete Vendor|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Peter Pan|Amusement Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Piglet|Snowy Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Pluto Hot Dog|New York Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Pluto Snowball|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Rapunzel|Camping Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Salty Seal|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Stitch Pirate|Cruise Getaway||Exclusive,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Stitch|Snowy Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Sulley|Tropical Getaway||Common,name,Sully,Sulley,name_alias
+Let's Go Series 1|Sulley|Tropical Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Tiana|Tropical Getaway||Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Tigger|International Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Tinker Bell|Amusement Getaway|34|Ultra Rare,rarity,Ultra Rare >,Ultra Rare,rarity_alias
+Let's Go Series 1|Ursula|Tropical Getaway||Common,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Winnie the Pooh|Snowy Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 1|Woody|Camping Getaway||Ultra Rare,bag_number,Bag,,drop_bare_bag_placeholder
+Let's Go Series 2|Angel|Lets Go Cruise|29|Rare,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Antonio|Lets Go Explore|14|Rare,group,Let's Go Explore,Lets Go Explore,group_alias
+Let's Go Series 2|Ariel|Lets Go Cruise|??|Common,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Aurora|Lets Go Cruise|14|Ultra Rare,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Baymax|Lets Go International Getaway|21|Common,group,Let's Go International Getaway,Lets Go International Getaway,group_alias
+Let's Go Series 2|Bruce|Lets Go Cruise|27|Rare,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Bullseye|Lets Go Dude Ranch|06|Rare,group,Let's Go Dude Ranch,Lets Go Dude Ranch,group_alias
+Let's Go Series 2|Captain Hook|Lets Go Cruise|??|Ultra Rare,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Chip|Lets Go Dude Ranch|07|Rare,group,Let's Go Dude Ranch,Lets Go Dude Ranch,group_alias
+Let's Go Series 2|Clarabelle|Lets Go Dude Ranch|??|Rare,group,Let's Go Dude Ranch,Lets Go Dude Ranch,group_alias
+Let's Go Series 2|Clarice|Lets Go Dude Ranch|08|Ultra Rare,group,Let's Go Dude Ranch,Lets Go Dude Ranch,group_alias
+Let's Go Series 2|Daisy Duck|Lets Go Cruise|30|Common,group,Let's Go Cruise,Lets Go Cruise,group_alias
+Let's Go Series 2|Mickey Mouse|Lets Go Round The World|35|Rare,name,Mickey mouse,Mickey Mouse,name_alias
+Let's Go Series 2|Winnie the Pooh|Lets Go Dude Ranch|01|Common,name,Winnie The Pooh,Winnie the Pooh,name_alias
