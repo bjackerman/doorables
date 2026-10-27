@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doorables Crop Helper</title>
+  <link rel="stylesheet" href="cropper.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🪟 Doorables Crop Helper</h1>
+      <p>Load a checklist, line up the grid overlay, set filenames, export rules.</p>
+    </header>
+
+    <div class="toolbar">
+      <div class="group">
+        <label for="imageInput">Load image</label>
+        <input type="file" id="imageInput" accept="image/*">
+      </div>
+      <div class="group">
+        <button id="measureBtn" class="toolbtn" title="Drag on image to measure a cell">📏 Measure cell</button>
+        <span id="measureResult" class="measure-result"></span>
+      </div>
+      <div class="group">
+        <label>Rows <input type="number" id="rows" value="6" min="1" max="20"></label>
+        <label>Columns <input type="number" id="cols" value="7" min="1" max="20"></label>
+      </div>
+      <div class="group">
+        <label>Cell pad <input type="number" id="cellPad" value="6" min="0" max="50"></label>
+        <label>Spacing <input type="number" id="spacing" value="0" min="0" max="50"></label>
+      </div>
+      <div class="group">
+        <label>Offset X <input type="number" id="offsetX" value="0" min="-500" max="500"></label>
+        <label>Offset Y <input type="number" id="offsetY" value="0" min="-500" max="500"></label>
+      </div>
+      <div class="group">
+        <label>Scale % <input type="number" id="scale" value="100" min="10" max="200"></label>
+        <label>Show labels <input type="checkbox" id="showLabels" checked></label>
+      </div>
+      <div class="group cell-size">
+        <label>Cell W <input type="number" id="cellW" value="" placeholder="auto" min="10" max="2000"></label>
+        <label>Cell H <input type="number" id="cellH" value="" placeholder="auto" min="10" max="2000"></label>
+        <label>Use exact <input type="checkbox" id="useExactCell" title="Use Cell W/H instead of dividing image evenly"></label>
+      </div>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="canvas"></canvas>
+      <div id="dropzone" class="dropzone">Drop checklist image here or use Load image</div>
+    </div>
+
+    <div class="naming">
+      <h2>Filename rule</h2>
+      <div class="group">
+        <label>Series name
+          <input type="text" id="seriesName" value="series6" placeholder="e.g. series10">
+        </label>
+        <label>Template
+          <input type="text" id="fileTemplate" value="{series}_r{r}_c{c}.jpg" placeholder="{series}_r{r}_c{c}.jpg">
+        </label>
+        <label>Output folder
+          <input type="text" id="outFolder" value="crops/series6" placeholder="crops/series6">
+        </label>
+      </div>
+      <p class="hint">Tokens: <code>{series}</code>, <code>{r}</code> (0-based row), <code>{c}</code> (0-based col), <code>{n}</code> (1-based cell number).</p>
+    </div>
+
+    <div class="actions">
+      <button id="previewBtn">Preview crops</button>
+      <button id="exportBtn">Export crop rules JSON</button>
+      <button id="copyJsonBtn">Copy JSON</button>
+      <button id="downloadScriptBtn">Download apply script</button>
+    </div>
+
+    <div class="preview" id="preview"></div>
+
+    <div class="output">
+      <h2>Rules JSON</h2>
+      <textarea id="jsonOut" rows="10" readonly></textarea>
+    </div>
+
+    <div class="instructions">
+      <h3>How to use</h3>
+      <ol>
+        <li>Drop or load a checklist image.</li>
+        <li>Click <strong>📏 Measure cell</strong>, drag on the image to measure one figure cell, then check <strong>Use exact</strong> to apply that size.</li>
+        <li>Set rows and columns to match the figure grid.</li>
+        <li>Adjust Offset X/Y until each cell sits around one figure.</li>
+        <li>Cell pad removes extra border pixels from each crop.</li>
+        <li>Spacing adds gutter pixels between cells (rarely needed).</li>
+        <li>Choose a series name and filename template.</li>
+        <li>Click <strong>Export crop rules JSON</strong>.</li>
+        <li>Run the downloaded script in the project root: <code>python apply_crop_rules.py</code></li>
+      </ol>
+    </div>
+  </div>
+  <script src="cropper.js"></script>
+</body>
+</html>

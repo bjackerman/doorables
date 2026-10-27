@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doorables Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🚪 Doorables Tracker</h1>
+    <p>Search codes, track your personal collection, and browse visuals.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input id="search" type="text" placeholder="Search name, series, code, rarity, group..." />
+      <select id="groupFilter">
+        <option value="">All Groups</option>
+      </select>
+      <select id="seriesFilter">
+        <option value="">All Series</option>
+      </select>
+      <select id="rarityFilter">
+        <option value="">All Rarities</option>
+      </select>
+      <label><input id="ownedOnly" type="checkbox" /> Owned only</label>
+      <label><input id="needOnly" type="checkbox" /> Need only</label>
+      <label><input id="wishlistOnly" type="checkbox" /> Wishlist only</label>
+      <button id="ownFilteredBtn" type="button">Mark all filtered owned</button>
+      <button id="exportBtn">Export JSON</button>
+      <button id="importBtn">Import JSON</button>
+      <button id="exportCsvBtn">Export CSV</button>
+      <button id="importCsvBtn">Import CSV</button>
+      <button id="showCodesBtn">Code finder</button>
+      <input id="importFile" type="file" accept=".json,application/json" hidden />
+      <input id="importCsvFile" type="file" accept=".csv,text/csv" hidden />
+      <div class="stats">
+        <span id="totalStat">Total: 0</span>
+        <span id="ownedStat">Owned: 0</span>
+        <span id="needStat">Need: 0</span>
+        <span id="wishStat">Wishlist: 0</span>
+      </div>
+    </section>
+
+    <details id="collectionOverview" class="collection-overview">
+      <summary>Collection overview — browse progress by collection</summary>
+      <section id="groupSummary" class="group-summary" aria-label="Collection progress"></section>
+    </details>
+
+    <section id="gallery" class="gallery"></section>
+  </main>
+
+  <footer>
+    <p>Catalog data from a community Google Sheet and the Disney Doorables Wiki, including In Full Bloom and Ticket to Fun. Available images are sourced from the
+      <a href="https://disney-doorables.fandom.com/wiki/Disney_Doorables" target="_blank" rel="noopener noreferrer">Disney Doorables Wiki</a>.
+      Entries without a verified wiki image show a placeholder.</p>
+  </footer>
+
+  <!-- Code finder modal -->
+  <div id="codeModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-modal" id="closeCodeModal">×</button>
+      <h2>Code finder</h2>
+      <p class="hint">Enter a list of bag codes or figure names separated by commas, spaces, or newlines. See which figures you still need and which you own.</p>
+      <textarea id="codeInput" rows="6" placeholder="e.g. 12, 18, 35, Ariel, Buzz"></textarea>
+      <div class="modal-actions">
+        <label><input type="checkbox" id="codeNeedOnly" checked /> Show only needed figures</label>
+        <button id="runCodeSearch">Find figures</button>
+      </div>
+      <div id="codeResults" class="code-results"></div>
+    </div>
+  </div>
+
+  <script src="shared/collection-transfer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
