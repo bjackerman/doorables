@@ -1,0 +1,1012 @@
+[
+  {
+    "Name": "Alice",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "40",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "alice.png"
+  },
+  {
+    "Name": "Alien",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "alien.png"
+  },
+  {
+    "Name": "Buzz Lightyear",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "buzz_lightyear.png"
+  },
+  {
+    "Name": "Chip",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "18",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "chip.png"
+  },
+  {
+    "Name": "Chip Waiter",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "chip_waiter.png"
+  },
+  {
+    "Name": "Clarice Lei",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "clarice_lei.png"
+  },
+  {
+    "Name": "Clarabelle Cow",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "clarabelle_cow.png"
+  },
+  {
+    "Name": "Daisy Duck Sunburn",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "daisy_duck_sunburn.png"
+  },
+  {
+    "Name": "Daisy Duck",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "daisy_duck.png"
+  },
+  {
+    "Name": "Dale",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "dale.png"
+  },
+  {
+    "Name": "Dale Waiter",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "dale_waiter.png"
+  },
+  {
+    "Name": "Donald Duck",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "donald_duck.png"
+  },
+  {
+    "Name": "Donald Duck Captain",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "donald_duck_captain.png"
+  },
+  {
+    "Name": "Donald Duck Taxi",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "donald_duck_taxi.png"
+  },
+  {
+    "Name": "Dumbo",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "19",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "dumbo.png"
+  },
+  {
+    "Name": "Eeyore",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "36",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "eeyore.png"
+  },
+  {
+    "Name": "Elsa",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "08",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "elsa.png"
+  },
+  {
+    "Name": "Figaro",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "figaro.png"
+  },
+  {
+    "Name": "Ferdie Drink",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "ferdie_drink.png"
+  },
+  {
+    "Name": "Genie",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "genie.png"
+  },
+  {
+    "Name": "Goofy Blue Tux",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "goofy_blue_tux.png"
+  },
+  {
+    "Name": "Goofy",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "11",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "goofy.png"
+  },
+  {
+    "Name": "Goofy Pizza",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "goofy_pizza.png"
+  },
+  {
+    "Name": "Jiminy Cricket",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "jiminy_cricket.png"
+  },
+  {
+    "Name": "Little Toot Tug",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "little_toot_tug.png"
+  },
+  {
+    "Name": "Marie",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "25",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "marie.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_bag.png"
+  },
+  {
+    "Name": "Mickey Mouse Captain",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_captain.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_international_getaway.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_snowy_getaway.png"
+  },
+  {
+    "Name": "Mickey Mouse Tourist",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_tourist.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "20",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mickey_mouse_20.png"
+  },
+  {
+    "Name": "Mike Wazowski",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "04",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "mike_wazowski.png"
+  },
+  {
+    "Name": "Minnie Mouse Captain",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "minnie_mouse_captain.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "minnie_mouse.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "21",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "minnie_mouse_21.png"
+  },
+  {
+    "Name": "Minnie Mouse Liberty",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "minnie_mouse_liberty.png"
+  },
+  {
+    "Name": "Morty Ice Cream",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "morty_ice_cream.png"
+  },
+  {
+    "Name": "Olaf",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "29",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "olaf.png"
+  },
+  {
+    "Name": "Pascal",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "03",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "pascal.png"
+  },
+  {
+    "Name": "Pete Eating",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "pete_eating.png"
+  },
+  {
+    "Name": "Pete Vendor",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "pete_vendor.png"
+  },
+  {
+    "Name": "Peter Pan",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "peter_pan.png"
+  },
+  {
+    "Name": "Piglet",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "piglet.png"
+  },
+  {
+    "Name": "Pinocchio",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "13",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "pinocchio.png"
+  },
+  {
+    "Name": "Pluto Hot Dog",
+    "Group": "New York Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Ultimate vacation",
+    "series": "Lets Go S1",
+    "image_name": "pluto_hot_dog.png"
+  },
+  {
+    "Name": "Pluto Snowball",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "pluto_snowball.png"
+  },
+  {
+    "Name": "Pocahontas",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "15",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "pocahontas.png"
+  },
+  {
+    "Name": "Rapunzel",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "rapunzel.png"
+  },
+  {
+    "Name": "Rex",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "19",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "rex.png"
+  },
+  {
+    "Name": "Salty Seal",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "salty_seal.png"
+  },
+  {
+    "Name": "Stitch Pirate",
+    "Group": "Cruise Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Exclusive",
+    "Notes": "Cruise the world mega peek",
+    "series": "Lets Go S1",
+    "image_name": "stitch_pirate.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "stitch.png"
+  },
+  {
+    "Name": "Sully",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "sully.png"
+  },
+  {
+    "Name": "Tiana",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "tiana.png"
+  },
+  {
+    "Name": "Tigger",
+    "Group": "International Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "tigger.png"
+  },
+  {
+    "Name": "Tinker Bell",
+    "Group": "Amusement Getaway",
+    "Franchise": "",
+    "Bag#": "34",
+    "Rarity": "Ultra Rare >",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "tinker_bell.png"
+  },
+  {
+    "Name": "Ursula",
+    "Group": "Tropical Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "ursula.png"
+  },
+  {
+    "Name": "Winnie the Pooh",
+    "Group": "Snowy Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "winnie_the_pooh.png"
+  },
+  {
+    "Name": "Woody",
+    "Group": "Camping Getaway",
+    "Franchise": "",
+    "Bag#": "Bag",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S1",
+    "image_name": "woody.png"
+  },
+  {
+    "Name": "Angel",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "29",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "angel.png"
+  },
+  {
+    "Name": "Antonio",
+    "Group": "Let's Go Explore",
+    "Franchise": "",
+    "Bag#": "14",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "antonio.png"
+  },
+  {
+    "Name": "Ariel",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "??",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "ariel.png"
+  },
+  {
+    "Name": "Aurora",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "14",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "aurora.png"
+  },
+  {
+    "Name": "Baymax",
+    "Group": "Let's Go International Getaway",
+    "Franchise": "",
+    "Bag#": "21",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "baymax.png"
+  },
+  {
+    "Name": "Bruce",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "27",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "bruce.png"
+  },
+  {
+    "Name": "Bullseye",
+    "Group": "Let's Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "06",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "bullseye.png"
+  },
+  {
+    "Name": "Captain Hook",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "??",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "captain_hook.png"
+  },
+  {
+    "Name": "Chip",
+    "Group": "Let's Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "07",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "chip_07.png"
+  },
+  {
+    "Name": "Clarabelle",
+    "Group": "Let's Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "??",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "clarabelle.png"
+  },
+  {
+    "Name": "Clarice",
+    "Group": "Let's Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "08",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "clarice.png"
+  },
+  {
+    "Name": "Daisy Duck",
+    "Group": "Let's Go Cruise",
+    "Franchise": "",
+    "Bag#": "30",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "daisy_duck_30.png"
+  },
+  {
+    "Name": "Dale",
+    "Group": "Lets Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "05",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "dale_05.png"
+  },
+  {
+    "Name": "Donald Duck",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "40",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "donald_duck_40.png"
+  },
+  {
+    "Name": "Genie",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "37",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "genie_37.png"
+  },
+  {
+    "Name": "Jessie",
+    "Group": "Lets Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "02",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "jessie.png"
+  },
+  {
+    "Name": "Jose Carloca",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "24",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "jose_carloca.png"
+  },
+  {
+    "Name": "Jumba",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "36",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "jumba.png"
+  },
+  {
+    "Name": "Kermit",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "16",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "kermit.png"
+  },
+  {
+    "Name": "Lenny",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "15",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "lenny.png"
+  },
+  {
+    "Name": "Louis",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "22",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "louis.png"
+  },
+  {
+    "Name": "Mickey Mouse",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "17",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "mickey_mouse_17.png"
+  },
+  {
+    "Name": "Mickey mouse",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "35",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "mickey_mouse_35.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "09",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "minnie_mouse_09.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "minnie_mouse_lets_go_international_getaway.png"
+  },
+  {
+    "Name": "Minnie Mouse",
+    "Group": "Lets Go Around The World",
+    "Franchise": "",
+    "Bag#": "33",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "minnie_mouse_33.png"
+  },
+  {
+    "Name": "Mirabel",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "13",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "mirabel.png"
+  },
+  {
+    "Name": "Miss Piggy",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "20",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "miss_piggy.png"
+  },
+  {
+    "Name": "Mufasa",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "12",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "mufasa.png"
+  },
+  {
+    "Name": "Nemo",
+    "Group": "Lets Go Cruise",
+    "Franchise": "",
+    "Bag#": "26",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "nemo.png"
+  },
+  {
+    "Name": "Olaf",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "18",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "olaf_18.png"
+  },
+  {
+    "Name": "Panchito",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "39",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "panchito.png"
+  },
+  {
+    "Name": "Panda Mei",
+    "Group": "Lets Go International Getaway",
+    "Franchise": "",
+    "Bag#": "",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "panda_mei.png"
+  },
+  {
+    "Name": "Piglet",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "11",
+    "Rarity": "Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "piglet_11.png"
+  },
+  {
+    "Name": "Pleakley",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "38",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "pleakley.png"
+  },
+  {
+    "Name": "Roo",
+    "Group": "Lets Go Explore",
+    "Franchise": "",
+    "Bag#": "10",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "roo.png"
+  },
+  {
+    "Name": "Snow White",
+    "Group": "Lets Go Round The World",
+    "Franchise": "",
+    "Bag#": "34",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "snow_white.png"
+  },
+  {
+    "Name": "Stitch",
+    "Group": "Lets Go Cruise",
+    "Franchise": "",
+    "Bag#": "32",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "stitch_32.png"
+  },
+  {
+    "Name": "Tigger",
+    "Group": "Lets Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "04",
+    "Rarity": "Ultra Rare",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "tigger_04.png"
+  },
+  {
+    "Name": "Winnie The Pooh",
+    "Group": "Lets Go Dude Ranch",
+    "Franchise": "",
+    "Bag#": "01",
+    "Rarity": "Common",
+    "Notes": "",
+    "series": "Lets Go S2",
+    "image_name": "winnie_the_pooh_01.png"
+  }
+]

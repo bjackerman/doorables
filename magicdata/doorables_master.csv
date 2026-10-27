@@ -1,0 +1,307 @@
+figure_id,series,series_sort,group,franchise,name,bag_number,bag_number_sort,rarity,rarity_rank,notes,image_file,source_csv,image_relpath
+Series 11|Penny ( 101 Dalmations )|101 Dalmatians|06|Rare,Series 11,1,101 Dalmatians,101 Dalmatians,Penny ( 101 Dalmations ),06,6,Rare,2,,penny_101_dalmations.png,series11/series11.csv,images/penny_101_dalmations.png
+Series 11|Pongo|101 Dalmatians|07|Common,Series 11,1,101 Dalmatians,101 Dalmatians,Pongo,07,7,Common,1,,pongo.png,series11/series11.csv,images/pongo.png
+Series 11|Perdita|101 Dalmatians|08|Common,Series 11,1,101 Dalmatians,101 Dalmatians,Perdita,08,8,Common,1,,perdita.png,series11/series11.csv,images/perdita.png
+Series 11|Patch|101 Dalmatians|09|Ultra Rare,Series 11,1,101 Dalmatians,101 Dalmatians,Patch,09,9,Ultra Rare,3,,patch.png,series11/series11.csv,images/series_11_patch.png
+Series 11|Rolly|101 Dalmatians|10|Rare,Series 11,1,101 Dalmatians,101 Dalmatians,Rolly,10,10,Rare,2,,rolly.png,series11/series11.csv,images/rolly.png
+Series 11|Wade Ripple|Elemental|21|Rare,Series 11,1,Elemental,Elemental,Wade Ripple,21,21,Rare,2,,wade_ripple.png,series11/series11.csv,images/wade_ripple.png
+Series 11|Ember Lumen|Elemental|22|Common,Series 11,1,Elemental,Elemental,Ember Lumen,22,22,Common,1,,ember_lumen.png,series11/series11.csv,images/ember_lumen.png
+Series 11|Bernie|Elemental|23|Rare,Series 11,1,Elemental,Elemental,Bernie,23,23,Rare,2,,bernie.png,series11/series11.csv,images/bernie.png
+Series 11|Gale|Elemental|24|Common,Series 11,1,Elemental,Elemental,Gale,24,24,Common,1,,gale.png,series11/series11.csv,images/gale.png
+Series 11|Clod|Elemental|25|Ultra Rare,Series 11,1,Elemental,Elemental,Clod,25,25,Ultra Rare,3,,clod.png,series11/series11.csv,images/clod.png
+Series 11|Sorcerer Mickey|Fantasia|16|Common,Series 11,1,Fantasia,Fantasia,Sorcerer Mickey,16,16,Common,1,,sorcerer_mickey.png,series11/series11.csv,images/sorcerer_mickey.png
+Series 11|Peter Pegasus|Fantasia|17|Rare,Series 11,1,Fantasia,Fantasia,Peter Pegasus,17,17,Rare,2,,peter_pegasus.png,series11/series11.csv,images/peter_pegasus.png
+Series 11|Ben Ali Gator|Fantasia|18|Rare,Series 11,1,Fantasia,Fantasia,Ben Ali Gator,18,18,Rare,2,,ben_ali_gator.png,series11/series11.csv,images/ben_ali_gator.png
+Series 11|Hyacinth Hippo|Fantasia|19|Ultra Rare,Series 11,1,Fantasia,Fantasia,Hyacinth Hippo,19,19,Ultra Rare,3,,hyacinth_hippo.png,series11/series11.csv,images/hyacinth_hippo.png
+Series 11|Madame Upanova|Fantasia|20|Common,Series 11,1,Fantasia,Fantasia,Madame Upanova,20,20,Common,1,,madame_upanova.png,series11/series11.csv,images/madame_upanova.png
+Series 11|Nemo|Finding Nemo|26|Common,Series 11,1,Finding Nemo,Finding Nemo,Nemo,26,26,Common,1,,nemo.png,series11/series11.csv,images/series_11_nemo.png
+Series 11|Darla|Finding Nemo|27|Rare,Series 11,1,Finding Nemo,Finding Nemo,Darla,27,27,Rare,2,,darla.png,series11/series11.csv,images/darla.png
+Series 11|Bubbles|Finding Nemo|28|Common,Series 11,1,Finding Nemo,Finding Nemo,Bubbles,28,28,Common,1,,bubbles.png,series11/series11.csv,images/bubbles.png
+Series 11|Gill|Finding Nemo|29|Common,Series 11,1,Finding Nemo,Finding Nemo,Gill,29,29,Common,1,,gill.png,series11/series11.csv,images/gill.png
+Series 11|Peach|Finding Nemo|30|Rare,Series 11,1,Finding Nemo,Finding Nemo,Peach,30,30,Rare,2,,peach.png,series11/series11.csv,images/peach.png
+Series 11|Gurgle|Finding Nemo|31|Rare,Series 11,1,Finding Nemo,Finding Nemo,Gurgle,31,31,Rare,2,,gurgle.png,series11/series11.csv,images/gurgle.png
+Series 11|Bloat|Finding Nemo|32|Ultra Rare,Series 11,1,Finding Nemo,Finding Nemo,Bloat,32,32,Ultra Rare,3,,bloat.png,series11/series11.csv,images/bloat.png
+Series 11|Genie|Limited Edition||Limited Edition,Series 11,1,Limited Edition,,Genie,,-1,Limited Edition,5,,genie.png,series11/series11.csv,images/series_11_genie.png
+Series 11|Pepita|Limited Edition||Limited Edition,Series 11,1,Limited Edition,,Pepita,,-1,Limited Edition,5,,pepita.png,series11/series11.csv,images/pepita.png
+Series 11|Michael|Peter Pan||Rare,Series 11,1,Peter Pan,Peter Pan,Michael,,-1,Rare,2,,michael.png,series11/series11.csv,images/michael.png
+Series 11|Tootles|Peter Pan|38|Common,Series 11,1,Peter Pan,Peter Pan,Tootles,38,38,Common,1,,tootles.png,series11/series11.csv,images/tootles.png
+Series 11|Peter Pan|Peter Pan|39|Common,Series 11,1,Peter Pan,Peter Pan,Peter Pan,39,39,Common,1,,peter_pan.png,series11/series11.csv,images/series_11_peter_pan.png
+Series 11|Cubby|Peter Pan|41|Ultra Rare,Series 11,1,Peter Pan,Peter Pan,Cubby,41,41,Ultra Rare,3,,cubby.png,series11/series11.csv,images/cubby.png
+Series 11|John|Peter Pan|42|Rare,Series 11,1,Peter Pan,Peter Pan,John,42,42,Rare,2,,john.png,series11/series11.csv,images/john.png
+Series 11|Slightly|Peter Pan|43|Common,Series 11,1,Peter Pan,Peter Pan,Slightly,43,43,Common,1,,slightly.png,series11/series11.csv,images/slightly.png
+Series 11|Mickey Mouse|Special Edition|49|Special Edition,Series 11,1,Special Edition,,Mickey Mouse,49,49,Special Edition,4,,mickey_mouse.png,series11/series11.csv,images/series_11_mickey_mouse.png
+Series 11|Minnie Mouse|Special Edition|50|Special Edition,Series 11,1,Special Edition,,Minnie Mouse,50,50,Special Edition,4,,minnie_mouse.png,series11/series11.csv,images/series_11_minnie_mouse.png
+Series 11|Stitch|Special Edition|51|Special Edition,Series 11,1,Special Edition,,Stitch,51,51,Special Edition,4,,stitch.png,series11/series11.csv,images/series_11_stitch.png
+Series 11|Marie|Special Edition|52|Special Edition,Series 11,1,Special Edition,,Marie,52,52,Special Edition,4,,marie.png,series11/series11.csv,images/series_11_marie.png
+Series 11|Winnie the Pooh|Special Edition|53|Special Edition,Series 11,1,Special Edition,,Winnie the Pooh,53,53,Special Edition,4,,winnie_the_pooh.png,series11/series11.csv,images/series_11_winnie_the_pooh.png
+Series 11|Tinker Bell|Special Edition|54|Special Edition,Series 11,1,Special Edition,,Tinker Bell,54,54,Special Edition,4,,tinker_bell.png,series11/series11.csv,images/series_11_tinker_bell.png
+Series 11|Tigger|Special Edition|55|Special Edition,Series 11,1,Special Edition,,Tigger,55,55,Special Edition,4,,tigger.png,series11/series11.csv,images/series_11_tigger.png
+Series 11|Aurora|Special Edition|56|Special Edition,Series 11,1,Special Edition,,Aurora,56,56,Special Edition,4,,aurora.png,series11/series11.csv,images/series_11_aurora.png
+Series 11|Olaf|Special Edition|57|Special Edition,Series 11,1,Special Edition,,Olaf,57,57,Special Edition,4,,olaf.png,series11/series11.csv,images/series_11_olaf.png
+Series 11|Cheshire Cat|Special Edition|58|Special Edition,Series 11,1,Special Edition,,Cheshire Cat,58,58,Special Edition,4,,cheshire_cat.png,series11/series11.csv,images/series_11_cheshire_cat.png
+Series 11|Flynn Rider|Tangled|33|Rare,Series 11,1,Tangled,Tangled,Flynn Rider,33,33,Rare,2,,flynn_rider.png,series11/series11.csv,images/flynn_rider.png
+Series 11|Rapunzel|Tangled|34|Common,Series 11,1,Tangled,Tangled,Rapunzel,34,34,Common,1,,rapunzel.png,series11/series11.csv,images/series_11_rapunzel.png
+Series 11|Maximus|Tangled|35|Common,Series 11,1,Tangled,Tangled,Maximus,35,35,Common,1,,maximus.png,series11/series11.csv,images/maximus.png
+Series 11|Ulf|Tangled|36|Rare,Series 11,1,Tangled,Tangled,Ulf,36,36,Rare,2,,ulf.png,series11/series11.csv,images/ulf.png
+Series 11|Hook Hand|Tangled|37|Ultra Rare,Series 11,1,Tangled,Tangled,Hook Hand,37,37,Ultra Rare,3,,hook_hand.png,series11/series11.csv,images/hook_hand.png
+Series 11|Tiana|The Princess and the Frog|44|Common,Series 11,1,The Princess and the Frog,The Princess and the Frog,Tiana,44,44,Common,1,,tiana.png,series11/series11.csv,images/series_11_tiana.png
+Series 11|Charlotte|The Princess and the Frog|45|Common,Series 11,1,The Princess and the Frog,The Princess and the Frog,Charlotte,45,45,Common,1,,charlotte.png,series11/series11.csv,images/charlotte.png
+Series 11|Mama Odie|The Princess and the Frog|46|Rare,Series 11,1,The Princess and the Frog,The Princess and the Frog,Mama Odie,46,46,Rare,2,,mama_odie.png,series11/series11.csv,images/mama_odie.png
+Series 11|Prince Naveen|The Princess and the Frog|47|Rare,Series 11,1,The Princess and the Frog,The Princess and the Frog,Prince Naveen,47,47,Rare,2,,prince_naveen.png,series11/series11.csv,images/series_11_prince_naveen.png
+Series 11|Eli Big Daddy|The Princess and the Frog|48|Ultra Rare,Series 11,1,The Princess and the Frog,The Princess and the Frog,Eli Big Daddy,48,48,Ultra Rare,3,,eli_big_daddy.png,series11/series11.csv,images/eli_big_daddy.png
+Series 11|Madame Medusa|The Rescuers||Ultra Rare,Series 11,1,The Rescuers,The Rescuers,Madame Medusa,,-1,Ultra Rare,3,,madame_medusa.png,series11/series11.csv,images/madame_medusa.png
+Series 11|Miss Bianca|The Rescuers|11|Common,Series 11,1,The Rescuers,The Rescuers,Miss Bianca,11,11,Common,1,,miss_bianca.png,series11/series11.csv,images/miss_bianca.png
+Series 11|Bernard|The Rescuers|12|Rare,Series 11,1,The Rescuers,The Rescuers,Bernard,12,12,Rare,2,,bernard.png,series11/series11.csv,images/bernard.png
+Series 11|Penny (Girl)|The Rescuers|13|Common,Series 11,1,The Rescuers,The Rescuers,Penny (Girl),13,13,Common,1,,penny_girl.png,series11/series11.csv,images/penny_girl.png
+Series 11|Orville|The Rescuers|14|Rare,Series 11,1,The Rescuers,The Rescuers,Orville,14,14,Rare,2,,orville.png,series11/series11.csv,images/orville.png
+Series 11|Stu Hopps|Zootopia|04|Common,Series 11,1,Zootopia,Zootopia,Stu Hopps,04,4,Common,1,,stu_hopps.png,series11/series11.csv,images/stu_hopps.png
+Series 11|Judy Hopps|Zootopia+|01|Common,Series 11,1,Zootopia+,Zootopia+,Judy Hopps,01,1,Common,1,,judy_hopps.png,series11/series11.csv,images/judy_hopps.png
+Series 11|Nick|Zootopia+|02|Rare,Series 11,1,Zootopia+,Zootopia+,Nick,02,2,Rare,2,,nick.png,series11/series11.csv,images/nick.png
+Series 11|Priscilla|Zootopia+|03|Ultra Rare,Series 11,1,Zootopia+,Zootopia+,Priscilla,03,3,Ultra Rare,3,,priscilla.png,series11/series11.csv,images/priscilla.png
+Series 11|Fru Fru|Zootopia+|05|Rare,Series 11,1,Zootopia+,Zootopia+,Fru Fru,05,5,Rare,2,,fru_fru.png,series11/series11.csv,images/fru_fru.png
+Series 12|Mickey Mouse|8-Bit|41|Special Edition,Series 12,2,8-Bit,Mickey and Friends,Mickey Mouse,41,41,Special Edition,4,,mickey_mouse.png,series12/series12.csv,images/series_12_mickey_mouse.png
+Series 12|Minnie Mouse|8-Bit|42|Special Edition,Series 12,2,8-Bit,Mickey and Friends,Minnie Mouse,42,42,Special Edition,4,,minnie_mouse.png,series12/series12.csv,images/series_12_minnie_mouse.png
+Series 12|Stitch|8-Bit|43|Special Edition,Series 12,2,8-Bit,Lilo and Stitch,Stitch,43,43,Special Edition,4,,stitch.png,series12/series12.csv,images/series_12_stitch.png
+Series 12|Dumbo|8-Bit|44|Special Edition,Series 12,2,8-Bit,Dumbo,Dumbo,44,44,Special Edition,4,,dumbo.png,series12/series12.csv,images/series_12_dumbo.png
+Series 12|Winnie the Pooh|8-Bit|45|Special Edition,Series 12,2,8-Bit,Winnie the Pooh,Winnie the Pooh,45,45,Special Edition,4,,winnie_the_pooh.png,series12/series12.csv,images/series_12_winnie_the_pooh.png
+Series 12|Tigger|8-Bit|46|Special Edition,Series 12,2,8-Bit,Winnie the Pooh,Tigger,46,46,Special Edition,4,,tigger.png,series12/series12.csv,images/series_12_tigger.png
+Series 12|Vanellope|8-Bit|47|Special Edition,Series 12,2,8-Bit,Wreck it Ralph,Vanellope,47,47,Special Edition,4,,vanellope.png,series12/series12.csv,images/vanellope.png
+Series 12|Wreck it Ralph|8-Bit|48|Special Edition,Series 12,2,8-Bit,Wreck it Ralph,Wreck it Ralph,48,48,Special Edition,4,,wreck_it_ralph.png,series12/series12.csv,images/wreck_it_ralph.png
+Series 12|Alice|Alice in Wonderland|24|Rare,Series 12,2,Alice in Wonderland,Alice in Wonderland,Alice,24,24,Rare,2,,alice.png,series12/series12.csv,images/series_12_alice.png
+Series 12|Doorknob|Alice in Wonderland|25|Common,Series 12,2,Alice in Wonderland,Alice in Wonderland,Doorknob,25,25,Common,1,,doorknob.png,series12/series12.csv,images/doorknob.png
+Series 12|Rose|Alice in Wonderland|26|Ultra Rare,Series 12,2,Alice in Wonderland,Alice in Wonderland,Rose,26,26,Ultra Rare,3,,rose.png,series12/series12.csv,images/rose.png
+Series 12|Walrus|Alice in Wonderland|27|Common,Series 12,2,Alice in Wonderland,Alice in Wonderland,Walrus,27,27,Common,1,,walrus.png,series12/series12.csv,images/walrus.png
+Series 12|Dodo|Alice in Wonderland|28|Rare,Series 12,2,Alice in Wonderland,Alice in Wonderland,Dodo,28,28,Rare,2,,dodo.png,series12/series12.csv,images/dodo.png
+Series 12|Dormouse|Alice in Wonderland|29|Common,Series 12,2,Alice in Wonderland,Alice in Wonderland,Dormouse,29,29,Common,1,,dormouse.png,series12/series12.csv,images/dormouse.png
+Series 12|Cinderella|Cinderella|EX|Exclusive,Series 12,2,Cinderella,Cinderella,Cinderella,EX,-1,Exclusive,5,Mega Peek Only @ Target,cinderella_ex.png,series12/series12.csv,images/cinderella_ex.png
+Series 12|The King|Cinderella|EX|Exclusive,Series 12,2,Cinderella,Cinderella,The King,EX,-1,Exclusive,5,Mega Peek Only @ Target,the_king.png,series12/series12.csv,images/the_king.png
+Series 12|Nina Mirabel|Encanto|12|Common,Series 12,2,Encanto,Encanto,Nina Mirabel,12,12,Common,1,,nina_mirabel.png,series12/series12.csv,images/nina_mirabel.png
+Series 12|Isabela Madrigal|Encanto|13|Ultra Rare,Series 12,2,Encanto,Encanto,Isabela Madrigal,13,13,Ultra Rare,3,,isabela_madrigal.png,series12/series12.csv,images/isabela_madrigal.png
+Series 12|Alma Madrigal|Encanto|14|Rare,Series 12,2,Encanto,Encanto,Alma Madrigal,14,14,Rare,2,,alma_madrigal.png,series12/series12.csv,images/alma_madrigal.png
+Series 12|Felix Madrigal|Encanto|15|Common,Series 12,2,Encanto,Encanto,Felix Madrigal,15,15,Common,1,,felix_madrigal.png,series12/series12.csv,images/felix_madrigal.png
+Series 12|Bruno|Encanto|16|Rare,Series 12,2,Encanto,Encanto,Bruno,16,16,Rare,2,,bruno.png,series12/series12.csv,images/bruno.png
+Series 12|Agustin Madrigal|Encanto|17|Common,Series 12,2,Encanto,Encanto,Agustin Madrigal,17,17,Common,1,,agustin_madrigal.png,series12/series12.csv,images/agustin_madrigal.png
+Series 12|Lilo|Lilo & Stitch|EX|Exclusive,Series 12,2,Lilo & Stitch,Lilo and Stitch,Lilo,EX,-1,Exclusive,5,Mega Peek Only @ Target,lilo.png,series12/series12.csv,images/lilo.png
+Series 12|Mertle Edmonds|Lilo & Stitch|EX|Exclusive,Series 12,2,Lilo & Stitch,Lilo and Stitch,Mertle Edmonds,EX,-1,Exclusive,5,Mega Peek Only @ Target,mertle_edmonds.png,series12/series12.csv,images/mertle_edmonds.png
+Series 12|Princess Vanellope|Limited Edition|49|Limited Edition,Series 12,2,Limited Edition,Wreck it Ralph,Princess Vanellope,49,49,Limited Edition,5,Coin [Vanellope S12 SE Coin],princess_vanellope.png,series12/series12.csv,images/princess_vanellope.png
+Series 12|Fix it Felix Jr.|Limited Edition|50|Limited Edition,Series 12,2,Limited Edition,Wreck it Ralph,Fix it Felix Jr.,50,50,Limited Edition,5,Coin [Fix it Felix Coin S12 I],fix_it_felix_jr.png,series12/series12.csv,images/fix_it_felix_jr.png
+Series 12|Blazey|Onward|EX|Exclusive,Series 12,2,Onward,Onward,Blazey,EX,-1,Exclusive,5,Mega Peek Only @ Target,blazey.png,series12/series12.csv,images/blazey.png
+Series 12|Iandore Lightfoot|Onward|07|Common,Series 12,2,Onward,Onward,Iandore Lightfoot,07,7,Common,1,,iandore_lightfoot.png,series12/series12.csv,images/iandore_lightfoot.png
+Series 12|Barley Lightfoot|Onward|08|Rare,Series 12,2,Onward,Onward,Barley Lightfoot,08,8,Rare,2,,barley_lightfoot.png,series12/series12.csv,images/barley_lightfoot.png
+Series 12|The Maticor|Onward|09|Ultra Rare,Series 12,2,Onward,Onward,The Maticor,09,9,Ultra Rare,3,,the_maticor.png,series12/series12.csv,images/the_maticor.png
+Series 12|Laurel Lightfoot|Onward|10|Rare,Series 12,2,Onward,Onward,Laurel Lightfoot,10,10,Rare,2,,laurel_lightfoot.png,series12/series12.csv,images/laurel_lightfoot.png
+Series 12|Wilden Lightfoot|Onward|11|Common,Series 12,2,Onward,Onward,Wilden Lightfoot,11,11,Common,1,,wilden_lightfoot.png,series12/series12.csv,images/wilden_lightfoot.png
+Series 12|Tiana|Princess|30|Common,Series 12,2,Princess,The Princess and the Frog,Tiana,30,30,Common,1,,tiana.png,series12/series12.csv,images/series_12_tiana.png
+Series 12|Belle|Princess|31|Common,Series 12,2,Princess,Beauty and the Beast,Belle,31,31,Common,1,,belle.png,series12/series12.csv,images/series_12_belle.png
+Series 12|Cinderella|Princess|32|Common,Series 12,2,Princess,Cinderella,Cinderella,32,32,Common,1,,cinderella.png,series12/series12.csv,images/cinderella.png
+Series 12|Aurora|Princess|33|Ultra Rare,Series 12,2,Princess,Sleeping Beauty,Aurora,33,33,Ultra Rare,3,,aurora.png,series12/series12.csv,images/series_12_aurora.png
+Series 12|Rapunzel|Princess|34|Rare,Series 12,2,Princess,Tangled,Rapunzel,34,34,Rare,2,,rapunzel.png,series12/series12.csv,images/series_12_rapunzel.png
+Series 12|Jasmine|Princess|35|Rare,Series 12,2,Princess,Aladdin,Jasmine,35,35,Rare,2,,jasmine.png,series12/series12.csv,images/series_12_jasmine.png
+Series 12|Tong|Raya and the Last Dragon|EX|Exclusive,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Tong,EX,-1,Exclusive,5,Mega Peek Only @ Target,tong.png,series12/series12.csv,images/tong.png
+Series 12|Raya|Raya and the Last Dragon|18|Common,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Raya,18,18,Common,1,,raya.png,series12/series12.csv,images/raya.png
+Series 12|Tuk Tuk|Raya and the Last Dragon|19|Rare,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Tuk Tuk,19,19,Rare,2,,tuk_tuk.png,series12/series12.csv,images/tuk_tuk.png
+Series 12|Chief Benja|Raya and the Last Dragon|20|Common,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Chief Benja,20,20,Common,1,,chief_benja.png,series12/series12.csv,images/chief_benja.png
+Series 12|Princess Namaari|Raya and the Last Dragon|21|Common,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Princess Namaari,21,21,Common,1,,princess_namaari.png,series12/series12.csv,images/princess_namaari.png
+Series 12|Noi|Raya and the Last Dragon|22|Rare,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Noi,22,22,Rare,2,,noi.png,series12/series12.csv,images/noi.png
+Series 12|Sisu|Raya and the Last Dragon|23|Ultra Rare,Series 12,2,Raya and the Last Dragon,Raya and the Last Dragon,Sisu,23,23,Ultra Rare,3,,sisu.png,series12/series12.csv,images/sisu.png
+Series 12|Snow White|Snow White|EX|Exclusive,Series 12,2,Snow White,Snow White,Snow White,EX,-1,Exclusive,5,Mega Peek Only @ Target,snow_white.png,series12/series12.csv,images/series_12_snow_white.png
+Series 12|Basil|The Great Mouse Detective|EX|Exclusive,Series 12,2,The Great Mouse Detective,The Great Mouse Detective,Basil,EX,-1,Exclusive,5,Mega Peek Only @ Target,basil.png,series12/series12.csv,images/basil.png
+Series 12|Fidget|The Great Mouse Detective|EX|Exclusive,Series 12,2,The Great Mouse Detective,The Great Mouse Detective,Fidget,EX,-1,Exclusive,5,Mega Peek Only @ Target,fidget.png,series12/series12.csv,images/fidget.png
+Series 12|Olivia|The Great Mouse Detective|EX|Exclusive,Series 12,2,The Great Mouse Detective,The Great Mouse Detective,Olivia,EX,-1,Exclusive,5,Mega Peek Only @ Target,olivia.png,series12/series12.csv,images/olivia.png
+Series 12|Laverne|The Hunchback of Notre Dame|EX|Exclusive,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Laverne,EX,-1,Exclusive,5,Mega Peek Only @ Target,laverne.png,series12/series12.csv,images/laverne.png
+Series 12|Victor|The Hunchback of Notre Dame|EX|Exclusive,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Victor,EX,-1,Exclusive,5,Mega Peek Only @ Target,victor.png,series12/series12.csv,images/victor.png
+Series 12|Quasimodo|The Hunchback of Notre Dame|36|Common,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Quasimodo,36,36,Common,1,,quasimodo.png,series12/series12.csv,images/quasimodo.png
+Series 12|Esmeralda|The Hunchback of Notre Dame|37|Rare,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Esmeralda,37,37,Rare,2,,esmeralda.png,series12/series12.csv,images/esmeralda.png
+Series 12|Phoebus|The Hunchback of Notre Dame|38|Common,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Phoebus,38,38,Common,1,,phoebus.png,series12/series12.csv,images/phoebus.png
+Series 12|Clopin|The Hunchback of Notre Dame|39|Ultra Rare,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Clopin,39,39,Ultra Rare,3,,clopin.png,series12/series12.csv,images/clopin.png
+Series 12|Hugo|The Hunchback of Notre Dame|40|Common,Series 12,2,The Hunchback of Notre Dame,The Hunchback of Notre Dame,Hugo,40,40,Common,1,,hugo.png,series12/series12.csv,images/hugo.png
+Series 12|Mufasa|The Lion King|EX|Exclusive,Series 12,2,The Lion King,The Lion King,Mufasa,EX,-1,Exclusive,5,Mega Peek Only @ Target,mufasa.png,series12/series12.csv,images/series_12_mufasa.png
+Series 12|Rafiki|The Lion King|EX|Exclusive,Series 12,2,The Lion King,The Lion King,Rafiki,EX,-1,Exclusive,5,Mega Peek Only @ Target,rafiki.png,series12/series12.csv,images/rafiki.png
+Series 12|Bonnie|Toy Story|01|Common,Series 12,2,Toy Story,Toy Story,Bonnie,01,1,Common,1,,bonnie.png,series12/series12.csv,images/bonnie.png
+Series 12|Mr. Pricklepants|Toy Story|02|Rare,Series 12,2,Toy Story,Toy Story,Mr. Pricklepants,02,2,Rare,2,,mr_pricklepants.png,series12/series12.csv,images/mr_pricklepants.png
+Series 12|RC|Toy Story|03|Common,Series 12,2,Toy Story,Toy Story,RC,03,3,Common,1,,rc.png,series12/series12.csv,images/rc.png
+Series 12|Andy|Toy Story|04|Common,Series 12,2,Toy Story,Toy Story,Andy,04,4,Common,1,,andy.png,series12/series12.csv,images/andy.png
+Series 12|Stretch|Toy Story|05|Rare,Series 12,2,Toy Story,Toy Story,Stretch,05,5,Rare,2,,stretch.png,series12/series12.csv,images/stretch.png
+Series 12|Wheezy|Toy Story|06|Ultra Rare,Series 12,2,Toy Story,Toy Story,Wheezy,06,6,Ultra Rare,3,,wheezy.png,series12/series12.csv,images/wheezy.png
+Series 12|Chuckles The Clown|Toy Story 3|EX|Exclusive,Series 12,2,Toy Story 3,Toy Story,Chuckles The Clown,EX,-1,Exclusive,5,Mega Peek Only @ Target,chuckles_the_clown.png,series12/series12.csv,images/chuckles_the_clown.png
+Series 15|Tiana|Enchanted Blooms|01|Common,Series 15,3,Enchanted Blooms,The Princess and the Frog,Tiana,01,1,Common,1,,tiana.png,series15/series15.csv,images/series_15_tiana.png
+Series 15|Marie|Enchanted Blooms|02|Common,Series 15,3,Enchanted Blooms,Aristocats,Marie,02,2,Common,1,,marie.png,series15/series15.csv,images/series_15_marie.png
+Series 15|Daisy Duck|Enchanted Blooms|03|Common,Series 15,3,Enchanted Blooms,Mickey and Friends,Daisy Duck,03,3,Common,1,,daisy_duck.png,series15/series15.csv,images/series_15_daisy_duck.png
+Series 15|Isabela|Enchanted Blooms|04|Rare,Series 15,3,Enchanted Blooms,Encanto,Isabela,04,4,Rare,2,,isabela.png,series15/series15.csv,images/isabela.png
+Series 15|Tinker Bell|Enchanted Blooms|05|Rare,Series 15,3,Enchanted Blooms,Peter Pan,Tinker Bell,05,5,Rare,2,,tinker_bell.png,series15/series15.csv,images/series_15_tinker_bell.png
+Series 15|Eeyore|Enchanted Blooms|06|Ultra Rare,Series 15,3,Enchanted Blooms,Winnie the Pooh,Eeyore,06,6,Ultra Rare,3,,eeyore.png,series15/series15.csv,images/series_15_eeyore.png
+Series 15|Heimlich|Enchanted Blooms|07|Ultra Rare,Series 15,3,Enchanted Blooms,A Bugs Life,Heimlich,07,7,Ultra Rare,3,,heimlich.png,series15/series15.csv,images/series_15_heimlich.png
+Series 15|Rapunzel|Enchanted Blooms|28|Special Edition,Series 15,3,Enchanted Blooms,Tangled,Rapunzel,28,28,Special Edition,4,,rapunzel.png,series15/series15.csv,images/series_15_rapunzel.png
+Series 15|Angel|Fantasy Florals|18|Common,Series 15,3,Fantasy Florals,Lilo and Stitch,Angel,18,18,Common,1,,angel.png,series15/series15.csv,images/series_15_angel.png
+Series 15|Winnie the Pooh|Fantasy Florals|19|Common,Series 15,3,Fantasy Florals,Winnie the Pooh,Winnie the Pooh,19,19,Common,1,,winnie_the_pooh.png,series15/series15.csv,images/series_15_winnie_the_pooh.png
+Series 15|Mike Wazowski|Fantasy Florals|20|Common,Series 15,3,Fantasy Florals,Monsters Inc.,Mike Wazowski,20,20,Common,1,,mike_wazowski.png,series15/series15.csv,images/series_15_mike_wazowski.png
+Series 15|Alien|Fantasy Florals|21|Common,Series 15,3,Fantasy Florals,Toy Story,Alien,21,21,Common,1,,alien.png,series15/series15.csv,images/series_15_alien.png
+Series 15|Patch|Fantasy Florals|22|Rare,Series 15,3,Fantasy Florals,101 Dalmatians,Patch,22,22,Rare,2,,patch.png,series15/series15.csv,images/series_15_patch.png
+Series 15|Piglet|Fantasy Florals|23|Rare,Series 15,3,Fantasy Florals,Winnie the Pooh,Piglet,23,23,Rare,2,,piglet.png,series15/series15.csv,images/series_15_piglet.png
+Series 15|Lotso|Fantasy Florals|24|Rare,Series 15,3,Fantasy Florals,Toy Story,Lotso,24,24,Rare,2,,lotso.png,series15/series15.csv,images/series_15_lotso.png
+Series 15|Jack Skellington|Fantasy Florals|25|Ultra Rare,Series 15,3,Fantasy Florals,Nightmare Before Christmas,Jack Skellington,25,25,Ultra Rare,3,,jack_skellington.png,series15/series15.csv,images/series_15_jack_skellington.png
+Series 15|Pascal|Fantasy Florals|26|Ultra Rare,Series 15,3,Fantasy Florals,Tangled,Pascal,26,26,Ultra Rare,3,,pascal.png,series15/series15.csv,images/series_15_pascal.png
+Series 15|Kevin|Fantasy Florals|27|Ultra Rare,Series 15,3,Fantasy Florals,Up,Kevin,27,27,Ultra Rare,3,,kevin.png,series15/series15.csv,images/kevin.png
+Series 15|Stitch|Fantasy Florals|30|Special Edition,Series 15,3,Fantasy Florals,Lilo and Stitch,Stitch,30,30,Special Edition,4,,stitch.png,series15/series15.csv,images/series_15_stitch.png
+Series 15|Mickey Mouse|Topiary Treasures|08|Common,Series 15,3,Topiary Treasures,Mickey and Friends,Mickey Mouse,08,8,Common,1,,mickey_mouse.png,series15/series15.csv,images/series_15_mickey_mouse.png
+Series 15|Bambi|Topiary Treasures|09|Common,Series 15,3,Topiary Treasures,Bambi,Bambi,09,9,Common,1,,bambi.png,series15/series15.csv,images/bambi.png
+Series 15|Ariel|Topiary Treasures|10|Common,Series 15,3,Topiary Treasures,The Little Mermaid,Ariel,10,10,Common,1,,ariel.png,series15/series15.csv,images/series_15_ariel.png
+Series 15|Sally|Topiary Treasures|11|Common,Series 15,3,Topiary Treasures,Nightmare Before Christmas,Sally,11,11,Common,1,,sally.png,series15/series15.csv,images/sally.png
+Series 15|Minnie Mouse|Topiary Treasures|12|Rare,Series 15,3,Topiary Treasures,Mickey and Friends,Minnie Mouse,12,12,Rare,2,,minnie_mouse.png,series15/series15.csv,images/series_15_minnie_mouse.png
+Series 15|Pua|Topiary Treasures|13|Rare,Series 15,3,Topiary Treasures,Moana,Pua,13,13,Rare,2,,pua.png,series15/series15.csv,images/pua.png
+Series 15|Dumbo|Topiary Treasures|14|Rare,Series 15,3,Topiary Treasures,Dumbo,Dumbo,14,14,Rare,2,,dumbo.png,series15/series15.csv,images/series_15_dumbo.png
+Series 15|Te Fiti|Topiary Treasures|15|Ultra Rare,Series 15,3,Topiary Treasures,Moana,Te Fiti,15,15,Ultra Rare,3,,te_fiti.png,series15/series15.csv,images/te_fiti.png
+Series 15|Simba|Topiary Treasures|16|Ultra Rare,Series 15,3,Topiary Treasures,The Lion King,Simba,16,16,Ultra Rare,3,,simba.png,series15/series15.csv,images/simba.png
+Series 15|Fillmore|Topiary Treasures|17|Ultra Rare,Series 15,3,Topiary Treasures,Cars,Fillmore,17,17,Ultra Rare,3,,fillmore.png,series15/series15.csv,images/fillmore.png
+Series 15|Maleficent|Topiary Treasures|29|Special Edition,Series 15,3,Topiary Treasures,Sleeping Beauty,Maleficent,29,29,Special Edition,4,,maleficent.png,series15/series15.csv,images/maleficent.png
+Series 16|Rapunzel|All Fun & Games|11|Common,Series 16,4,All Fun & Games,Tangled,Rapunzel,11,11,Common,1,,rapunzel.png,series16/series16.csv,images/series_16_rapunzel.png
+Series 16|Daisy Duck|All Fun & Games|12|Common,Series 16,4,All Fun & Games,Mickey and Friends,Daisy Duck,12,12,Common,1,,daisy_duck.png,series16/series16.csv,images/series_16_daisy_duck.png
+Series 16|Prince Naveen|All Fun & Games|13|Common,Series 16,4,All Fun & Games,Princess and the Frog,Prince Naveen,13,13,Common,1,,prince_naveen.png,series16/series16.csv,images/series_16_prince_naveen.png
+Series 16|Ducky|All Fun & Games|14|Common,Series 16,4,All Fun & Games,Toy Story,Ducky,14,14,Common,1,,ducky.png,series16/series16.csv,images/ducky.png
+Series 16|Bunny|All Fun & Games|15|Rare,Series 16,4,All Fun & Games,Toy Story,Bunny,15,15,Rare,2,,bunny.png,series16/series16.csv,images/bunny.png
+Series 16|Hamm|All Fun & Games|16|Rare,Series 16,4,All Fun & Games,Toy Story,Hamm,16,16,Rare,2,,hamm.png,series16/series16.csv,images/hamm.png
+Series 16|Pinocchio|All Fun & Games|17|Rare,Series 16,4,All Fun & Games,Pinocchio,Pinocchio,17,17,Rare,2,,pinocchio.png,series16/series16.csv,images/series_16_pinocchio.png
+Series 16|Donald Duck|All Fun & Games|18|Ultra Rare,Series 16,4,All Fun & Games,Mickey and Friends,Donald Duck,18,18,Ultra Rare,3,,donald_duck.png,series16/series16.csv,images/series_16_donald_duck.png
+Series 16|Luisa|All Fun & Games|19|Ultra Rare,Series 16,4,All Fun & Games,Encanto,Luisa,19,19,Ultra Rare,3,,luisa.png,series16/series16.csv,images/luisa.png
+Series 16|Tigger|All Fun & Games|20|Special Edition,Series 16,4,All Fun & Games,Winnie the Pooh,Tigger,20,20,Special Edition,4,Iridescent,tigger.png,series16/series16.csv,images/series_16_tigger.png
+Series 16|Chip|Amazing Amusements||Ultra Rare,Series 16,4,Amazing Amusements,Mickey and Friends,Chip,,-1,Ultra Rare,3,,chip.png,series16/series16.csv,images/series_16_chip.png
+Series 16|Ariel|Amazing Amusements|21|Common,Series 16,4,Amazing Amusements,The Little Mermaid,Ariel,21,21,Common,1,,ariel.png,series16/series16.csv,images/series_16_ariel.png
+Series 16|Dale|Amazing Amusements|22|Common,Series 16,4,Amazing Amusements,Mickey and Friends,Dale,22,22,Common,1,,dale.png,series16/series16.csv,images/series_16_dale.png
+Series 16|Lotso|Amazing Amusements|23|Common,Series 16,4,Amazing Amusements,Toy Story,Lotso,23,23,Common,1,,lotso.png,series16/series16.csv,images/series_16_lotso.png
+Series 16|Angel|Amazing Amusements|24|Common,Series 16,4,Amazing Amusements,Lilo and Stitch,Angel,24,24,Common,1,,angel.png,series16/series16.csv,images/series_16_angel.png
+Series 16|Buzz Lightyear|Amazing Amusements|25|Rare,Series 16,4,Amazing Amusements,Toy Story,Buzz Lightyear,25,25,Rare,2,,buzz_lightyear.png,series16/series16.csv,images/series_16_buzz_lightyear.png
+Series 16|Belle|Amazing Amusements|26|Rare,Series 16,4,Amazing Amusements,Beauty and the Beast,Belle,26,26,Rare,2,,belle.png,series16/series16.csv,images/series_16_belle.png
+Series 16|Stitch|Amazing Amusements|27|Rare,Series 16,4,Amazing Amusements,Lilo and Stitch,Stitch,27,27,Rare,2,,stitch.png,series16/series16.csv,images/series_16_stitch.png
+Series 16|Leroy|Amazing Amusements|29|Ultra Rare,Series 16,4,Amazing Amusements,Lilo and Stitch,Leroy,29,29,Ultra Rare,3,,leroy.png,series16/series16.csv,images/leroy.png
+Series 16|Alien|Amazing Amusements|30|Special Edition,Series 16,4,Amazing Amusements,Toy Story,Alien,30,30,Special Edition,4,Glow in the dark,alien.png,series16/series16.csv,images/series_16_alien.png
+Series 16|Tramp|Enchanted Entertainers||Common,Series 16,4,Enchanted Entertainers,Lady and the Tramp,Tramp,,-1,Common,1,,tramp.png,series16/series16.csv,images/tramp.png
+Series 16|Goofy|Enchanted Entertainers|02|Common,Series 16,4,Enchanted Entertainers,Mickey and Friends,Goofy,02,2,Common,1,,goofy.png,series16/series16.csv,images/series_16_goofy.png
+Series 16|Minnie Mouse|Enchanted Entertainers|02|Common,Series 16,4,Enchanted Entertainers,Mickey and Friends,Minnie Mouse,02,2,Common,1,,minnie_mouse.png,series16/series16.csv,images/series_16_minnie_mouse.png
+Series 16|Elsa|Enchanted Entertainers|04|Common,Series 16,4,Enchanted Entertainers,Frozen,Elsa,04,4,Common,1,,elsa.png,series16/series16.csv,images/series_16_elsa.png
+Series 16|Oogie Boogie|Enchanted Entertainers|05|Rare,Series 16,4,Enchanted Entertainers,Nightmare Before Christmas,Oogie Boogie,05,5,Rare,2,,oogie_boogie.png,series16/series16.csv,images/oogie_boogie.png
+Series 16|Eeyore|Enchanted Entertainers|06|Rare,Series 16,4,Enchanted Entertainers,Winnie the Pooh,Eeyore,06,6,Rare,2,,eeyore.png,series16/series16.csv,images/series_16_eeyore.png
+Series 16|Lucifer|Enchanted Entertainers|07|Rare,Series 16,4,Enchanted Entertainers,Cinderella,Lucifer,07,7,Rare,2,,lucifer.png,series16/series16.csv,images/lucifer.png
+Series 16|Lady|Enchanted Entertainers|08|Ultra Rare,Series 16,4,Enchanted Entertainers,Lady and the Tramp,Lady,08,8,Ultra Rare,3,,lady.png,series16/series16.csv,images/lady.png
+Series 16|Mad Hatter|Enchanted Entertainers|09|Ultra Rare,Series 16,4,Enchanted Entertainers,Alice in Wonderland,Mad Hatter,09,9,Ultra Rare,3,,mad_hatter.png,series16/series16.csv,images/mad_hatter.png
+Series 16|Mickey Mouse|Enchanted Entertainers|10|Limited Edition,Series 16,4,Enchanted Entertainers,Mickey and Friends,Mickey Mouse,10,10,Limited Edition,5,"Metallic, with ticket",mickey_mouse.png,series16/series16.csv,images/series_16_mickey_mouse.png
+Series 16|Timothy Mouse|Festival Foodies|41|Common,Series 16,4,Festival Foodies,Dumbo,Timothy Mouse,41,41,Common,1,,timothy_mouse.png,series16/series16.csv,images/timothy_mouse.png
+Series 16|Tiana|Festival Foodies|42|Common,Series 16,4,Festival Foodies,Princess and the Frog,Tiana,42,42,Common,1,,tiana.png,series16/series16.csv,images/series_16_tiana.png
+Series 16|Remy|Festival Foodies|43|Common,Series 16,4,Festival Foodies,Ratatouille,Remy,43,43,Common,1,,remy.png,series16/series16.csv,images/remy.png
+Series 16|Olaf|Festival Foodies|44|Common,Series 16,4,Festival Foodies,Frozen,Olaf,44,44,Common,1,,olaf.png,series16/series16.csv,images/series_16_olaf.png
+Series 16|Finnick|Festival Foodies|45|Rare,Series 16,4,Festival Foodies,Zootopia,Finnick,45,45,Rare,2,,finnick.png,series16/series16.csv,images/finnick.png
+Series 16|Emile|Festival Foodies|46|Rare,Series 16,4,Festival Foodies,Ratatouille,Emile,46,46,Rare,2,,emile.png,series16/series16.csv,images/emile.png
+Series 16|Heimlich|Festival Foodies|47|Rare,Series 16,4,Festival Foodies,A Bug's Life,Heimlich,47,47,Rare,2,,heimlich.png,series16/series16.csv,images/series_16_heimlich.png
+Series 16|Mike Wazowski|Festival Foodies|48|Ultra Rare,Series 16,4,Festival Foodies,Monsters Inc.,Mike Wazowski,48,48,Ultra Rare,3,,mike_wazowski.png,series16/series16.csv,images/series_16_mike_wazowski.png
+Series 16|Evil Queen|Festival Foodies|49|Ultra Rare,Series 16,4,Festival Foodies,Snow White,Evil Queen,49,49,Ultra Rare,3,,evil_queen.png,series16/series16.csv,images/evil_queen.png
+Series 16|Cheshire Cat|Festival Foodies|50|Special Edition,Series 16,4,Festival Foodies,Alice in Wonderland,Cheshire Cat,50,50,Special Edition,4,Scented,cheshire_cat.png,series16/series16.csv,images/series_16_cheshire_cat.png
+Series 16|Alice|Perfect Prizes||Rare,Series 16,4,Perfect Prizes,Alice in Wonderland,Alice,,-1,Rare,2,,alice.png,series16/series16.csv,images/series_16_alice.png
+Series 16|Sulley|Perfect Prizes|31|Common,Series 16,4,Perfect Prizes,Monsters Inc.,Sulley,31,31,Common,1,,sulley.png,series16/series16.csv,images/sulley.png
+Series 16|Piglet|Perfect Prizes|32|Common,Series 16,4,Perfect Prizes,Winnie the Pooh,Piglet,32,32,Common,1,,piglet.png,series16/series16.csv,images/series_16_piglet.png
+Series 16|Cruella De Vil|Perfect Prizes|33|Common,Series 16,4,Perfect Prizes,101 Dalmatians,Cruella De Vil,33,33,Common,1,,cruella_de_vil.png,series16/series16.csv,images/cruella_de_vil.png
+Series 16|Tinker Bell|Perfect Prizes|34|Common,Series 16,4,Perfect Prizes,Peter Pan,Tinker Bell,34,34,Common,1,,tinker_bell.png,series16/series16.csv,images/series_16_tinker_bell.png
+Series 16|Jessie|Perfect Prizes|35|Rare,Series 16,4,Perfect Prizes,Toy Story,Jessie,35,35,Rare,2,,jessie.png,series16/series16.csv,images/series_16_jessie.png
+Series 16|Winnie the Pooh|Perfect Prizes|36|Rare,Series 16,4,Perfect Prizes,Winnie the Pooh,Winnie the Pooh,36,36,Rare,2,,winnie_the_pooh.png,series16/series16.csv,images/series_16_winnie_the_pooh.png
+Series 16|Jack Skellington|Perfect Prizes|38|Ultra Rare,Series 16,4,Perfect Prizes,Nightmare Before Christmas,Jack Skellington,38,38,Ultra Rare,3,,jack_skellington.png,series16/series16.csv,images/series_16_jack_skellington.png
+Series 16|Marie|Perfect Prizes|39|Ultra Rare,Series 16,4,Perfect Prizes,Aristocats,Marie,39,39,Ultra Rare,3,,marie.png,series16/series16.csv,images/series_16_marie.png
+Series 16|Jasmine|Perfect Prizes|40|Special Edition,Series 16,4,Perfect Prizes,Aladdin,Jasmine,40,40,Special Edition,4,Flocked,jasmine.png,series16/series16.csv,images/series_16_jasmine.png
+Let's Go Series 1|Donald Duck|Amusement Getaway||Rare,Let's Go Series 1,10,Amusement Getaway,,Donald Duck,,-1,Rare,2,,donald_duck.png,lets_go/letsgo.csv,images/lets_go_series_1_donald_duck.png
+Let's Go Series 1|Jiminy Cricket|Amusement Getaway||Rare,Let's Go Series 1,10,Amusement Getaway,,Jiminy Cricket,,-1,Rare,2,,jiminy_cricket.png,lets_go/letsgo.csv,images/jiminy_cricket.png
+Let's Go Series 1|Mickey Mouse|Amusement Getaway||Common,Let's Go Series 1,10,Amusement Getaway,,Mickey Mouse,,-1,Common,1,,mickey_mouse.png,lets_go/letsgo.csv,images/lets_go_series_1_mickey_mouse.png
+Let's Go Series 1|Peter Pan|Amusement Getaway||Common,Let's Go Series 1,10,Amusement Getaway,,Peter Pan,,-1,Common,1,,peter_pan.png,lets_go/letsgo.csv,images/lets_go_series_1_peter_pan.png
+Let's Go Series 1|Pinocchio|Amusement Getaway|13|Common,Let's Go Series 1,10,Amusement Getaway,,Pinocchio,13,13,Common,1,,pinocchio.png,lets_go/letsgo.csv,images/lets_go_series_1_pinocchio.png
+Let's Go Series 1|Dumbo|Amusement Getaway|19|Ultra Rare,Let's Go Series 1,10,Amusement Getaway,,Dumbo,19,19,Ultra Rare,3,,dumbo.png,lets_go/letsgo.csv,images/lets_go_series_1_dumbo.png
+Let's Go Series 1|Tinker Bell|Amusement Getaway|34|Ultra Rare,Let's Go Series 1,10,Amusement Getaway,,Tinker Bell,34,34,Ultra Rare,3,,tinker_bell.png,lets_go/letsgo.csv,images/lets_go_series_1_tinker_bell.png
+Let's Go Series 1|Alice|Amusement Getaway|40|Common,Let's Go Series 1,10,Amusement Getaway,,Alice,40,40,Common,1,,alice.png,lets_go/letsgo.csv,images/lets_go_series_1_alice.png
+Let's Go Series 1|Dale|Camping Getaway||Rare,Let's Go Series 1,10,Camping Getaway,,Dale,,-1,Rare,2,,dale.png,lets_go/letsgo.csv,images/lets_go_series_1_dale.png
+Let's Go Series 1|Mickey Mouse|Camping Getaway||Rare,Let's Go Series 1,10,Camping Getaway,,Mickey Mouse,,-1,Rare,2,,mickey_mouse_bag.png,lets_go/letsgo.csv,images/mickey_mouse_bag.png
+Let's Go Series 1|Rapunzel|Camping Getaway||Ultra Rare,Let's Go Series 1,10,Camping Getaway,,Rapunzel,,-1,Ultra Rare,3,,rapunzel.png,lets_go/letsgo.csv,images/lets_go_series_1_rapunzel.png
+Let's Go Series 1|Woody|Camping Getaway||Ultra Rare,Let's Go Series 1,10,Camping Getaway,,Woody,,-1,Ultra Rare,3,,woody.png,lets_go/letsgo.csv,images/woody.png
+Let's Go Series 1|Mike Wazowski|Camping Getaway|04|Common,Let's Go Series 1,10,Camping Getaway,,Mike Wazowski,04,4,Common,1,,mike_wazowski.png,lets_go/letsgo.csv,images/lets_go_series_1_mike_wazowski.png
+Let's Go Series 1|Pocahontas|Camping Getaway|15|Rare,Let's Go Series 1,10,Camping Getaway,,Pocahontas,15,15,Rare,2,,pocahontas.png,lets_go/letsgo.csv,images/pocahontas.png
+Let's Go Series 1|Chip|Camping Getaway|18|Common,Let's Go Series 1,10,Camping Getaway,,Chip,18,18,Common,1,,chip.png,lets_go/letsgo.csv,images/lets_go_series_1_chip.png
+Let's Go Series 1|Rex|Camping Getaway|19|Common,Let's Go Series 1,10,Camping Getaway,,Rex,19,19,Common,1,,rex.png,lets_go/letsgo.csv,images/rex.png
+Let's Go Series 1|Chip Waiter|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Chip Waiter,,-1,Exclusive,5,Cruise the world mega peek,chip_waiter.png,lets_go/letsgo.csv,images/chip_waiter.png
+Let's Go Series 1|Clarice Lei|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Clarice Lei,,-1,Exclusive,5,Cruise the world mega peek,clarice_lei.png,lets_go/letsgo.csv,images/clarice_lei.png
+Let's Go Series 1|Daisy Duck Sunburn|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Daisy Duck Sunburn,,-1,Exclusive,5,Cruise the world mega peek,daisy_duck_sunburn.png,lets_go/letsgo.csv,images/daisy_duck_sunburn.png
+Let's Go Series 1|Dale Waiter|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Dale Waiter,,-1,Exclusive,5,Cruise the world mega peek,dale_waiter.png,lets_go/letsgo.csv,images/dale_waiter.png
+Let's Go Series 1|Donald Duck Captain|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Donald Duck Captain,,-1,Exclusive,5,Cruise the world mega peek,donald_duck_captain.png,lets_go/letsgo.csv,images/donald_duck_captain.png
+Let's Go Series 1|Ferdie Drink|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Ferdie Drink,,-1,Exclusive,5,Cruise the world mega peek,ferdie_drink.png,lets_go/letsgo.csv,images/ferdie_drink.png
+Let's Go Series 1|Goofy Blue Tux|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Goofy Blue Tux,,-1,Exclusive,5,Cruise the world mega peek,goofy_blue_tux.png,lets_go/letsgo.csv,images/goofy_blue_tux.png
+Let's Go Series 1|Little Toot Tug|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Little Toot Tug,,-1,Exclusive,5,Cruise the world mega peek,little_toot_tug.png,lets_go/letsgo.csv,images/little_toot_tug.png
+Let's Go Series 1|Mickey Mouse Captain|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Mickey Mouse Captain,,-1,Exclusive,5,Cruise the world mega peek,mickey_mouse_captain.png,lets_go/letsgo.csv,images/mickey_mouse_captain.png
+Let's Go Series 1|Minnie Mouse Captain|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Minnie Mouse Captain,,-1,Exclusive,5,Cruise the world mega peek,minnie_mouse_captain.png,lets_go/letsgo.csv,images/minnie_mouse_captain.png
+Let's Go Series 1|Morty Ice Cream|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Morty Ice Cream,,-1,Exclusive,5,Cruise the world mega peek,morty_ice_cream.png,lets_go/letsgo.csv,images/morty_ice_cream.png
+Let's Go Series 1|Pete Eating|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Pete Eating,,-1,Exclusive,5,Ultimate vacation,pete_eating.png,lets_go/letsgo.csv,images/pete_eating.png
+Let's Go Series 1|Pluto Snowball|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Pluto Snowball,,-1,Exclusive,5,Cruise the world mega peek,pluto_snowball.png,lets_go/letsgo.csv,images/pluto_snowball.png
+Let's Go Series 1|Salty Seal|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Salty Seal,,-1,Exclusive,5,Cruise the world mega peek,salty_seal.png,lets_go/letsgo.csv,images/salty_seal.png
+Let's Go Series 1|Stitch Pirate|Cruise Getaway||Exclusive,Let's Go Series 1,10,Cruise Getaway,,Stitch Pirate,,-1,Exclusive,5,Cruise the world mega peek,stitch_pirate.png,lets_go/letsgo.csv,images/stitch_pirate.png
+Let's Go Series 1|Clarabelle Cow|International Getaway||Rare,Let's Go Series 1,10,International Getaway,,Clarabelle Cow,,-1,Rare,2,,clarabelle_cow.png,lets_go/letsgo.csv,images/clarabelle_cow.png
+Let's Go Series 1|Daisy Duck|International Getaway||Common,Let's Go Series 1,10,International Getaway,,Daisy Duck,,-1,Common,1,,daisy_duck.png,lets_go/letsgo.csv,images/lets_go_series_1_daisy_duck.png
+Let's Go Series 1|Figaro|International Getaway||Ultra Rare,Let's Go Series 1,10,International Getaway,,Figaro,,-1,Ultra Rare,3,,figaro.png,lets_go/letsgo.csv,images/figaro.png
+Let's Go Series 1|Genie|International Getaway||Rare,Let's Go Series 1,10,International Getaway,,Genie,,-1,Rare,2,,genie.png,lets_go/letsgo.csv,images/lets_go_series_1_genie.png
+Let's Go Series 1|Mickey Mouse|International Getaway||Rare,Let's Go Series 1,10,International Getaway,,Mickey Mouse,,-1,Rare,2,,mickey_mouse_international_getaway.png,lets_go/letsgo.csv,images/mickey_mouse_international_getaway.png
+Let's Go Series 1|Minnie Mouse|International Getaway||Common,Let's Go Series 1,10,International Getaway,,Minnie Mouse,,-1,Common,1,,minnie_mouse.png,lets_go/letsgo.csv,images/lets_go_series_1_minnie_mouse.png
+Let's Go Series 1|Tigger|International Getaway||Ultra Rare,Let's Go Series 1,10,International Getaway,,Tigger,,-1,Ultra Rare,3,,tigger.png,lets_go/letsgo.csv,images/lets_go_series_1_tigger.png
+Let's Go Series 1|Marie|International Getaway|25|Common,Let's Go Series 1,10,International Getaway,,Marie,25,25,Common,1,,marie.png,lets_go/letsgo.csv,images/lets_go_series_1_marie.png
+Let's Go Series 1|Donald Duck Taxi|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Donald Duck Taxi,,-1,Exclusive,5,Ultimate vacation,donald_duck_taxi.png,lets_go/letsgo.csv,images/donald_duck_taxi.png
+Let's Go Series 1|Goofy Pizza|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Goofy Pizza,,-1,Exclusive,5,Ultimate vacation,goofy_pizza.png,lets_go/letsgo.csv,images/goofy_pizza.png
+Let's Go Series 1|Mickey Mouse Tourist|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Mickey Mouse Tourist,,-1,Exclusive,5,Ultimate vacation,mickey_mouse_tourist.png,lets_go/letsgo.csv,images/mickey_mouse_tourist.png
+Let's Go Series 1|Minnie Mouse Liberty|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Minnie Mouse Liberty,,-1,Exclusive,5,Ultimate vacation,minnie_mouse_liberty.png,lets_go/letsgo.csv,images/minnie_mouse_liberty.png
+Let's Go Series 1|Pete Vendor|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Pete Vendor,,-1,Exclusive,5,Cruise the world mega peek,pete_vendor.png,lets_go/letsgo.csv,images/pete_vendor.png
+Let's Go Series 1|Pluto Hot Dog|New York Getaway||Exclusive,Let's Go Series 1,10,New York Getaway,,Pluto Hot Dog,,-1,Exclusive,5,Ultimate vacation,pluto_hot_dog.png,lets_go/letsgo.csv,images/pluto_hot_dog.png
+Let's Go Series 1|Alien|Snowy Getaway||Rare,Let's Go Series 1,10,Snowy Getaway,,Alien,,-1,Rare,2,,alien.png,lets_go/letsgo.csv,images/lets_go_series_1_alien.png
+Let's Go Series 1|Mickey Mouse|Snowy Getaway||Rare,Let's Go Series 1,10,Snowy Getaway,,Mickey Mouse,,-1,Rare,2,,mickey_mouse_snowy_getaway.png,lets_go/letsgo.csv,images/mickey_mouse_snowy_getaway.png
+Let's Go Series 1|Piglet|Snowy Getaway||Common,Let's Go Series 1,10,Snowy Getaway,,Piglet,,-1,Common,1,,piglet.png,lets_go/letsgo.csv,images/lets_go_series_1_piglet.png
+Let's Go Series 1|Stitch|Snowy Getaway||Common,Let's Go Series 1,10,Snowy Getaway,,Stitch,,-1,Common,1,,stitch.png,lets_go/letsgo.csv,images/lets_go_series_1_stitch.png
+Let's Go Series 1|Winnie the Pooh|Snowy Getaway||Ultra Rare,Let's Go Series 1,10,Snowy Getaway,,Winnie the Pooh,,-1,Ultra Rare,3,,winnie_the_pooh.png,lets_go/letsgo.csv,images/lets_go_series_1_winnie_the_pooh.png
+Let's Go Series 1|Pascal|Snowy Getaway|03|Common,Let's Go Series 1,10,Snowy Getaway,,Pascal,03,3,Common,1,,pascal.png,lets_go/letsgo.csv,images/lets_go_series_1_pascal.png
+Let's Go Series 1|Elsa|Snowy Getaway|08|Rare,Let's Go Series 1,10,Snowy Getaway,,Elsa,08,8,Rare,2,,elsa.png,lets_go/letsgo.csv,images/lets_go_series_1_elsa.png
+Let's Go Series 1|Goofy|Snowy Getaway|11|Common,Let's Go Series 1,10,Snowy Getaway,,Goofy,11,11,Common,1,,goofy.png,lets_go/letsgo.csv,images/lets_go_series_1_goofy.png
+Let's Go Series 1|Buzz Lightyear|Tropical Getaway||Ultra Rare,Let's Go Series 1,10,Tropical Getaway,,Buzz Lightyear,,-1,Ultra Rare,3,,buzz_lightyear.png,lets_go/letsgo.csv,images/lets_go_series_1_buzz_lightyear.png
+Let's Go Series 1|Sulley|Tropical Getaway||Common,Let's Go Series 1,10,Tropical Getaway,,Sulley,,-1,Common,1,,sully.png,lets_go/letsgo.csv,images/sully.png
+Let's Go Series 1|Tiana|Tropical Getaway||Rare,Let's Go Series 1,10,Tropical Getaway,,Tiana,,-1,Rare,2,,tiana.png,lets_go/letsgo.csv,images/lets_go_series_1_tiana.png
+Let's Go Series 1|Ursula|Tropical Getaway||Common,Let's Go Series 1,10,Tropical Getaway,,Ursula,,-1,Common,1,,ursula.png,lets_go/letsgo.csv,images/ursula.png
+Let's Go Series 1|Mickey Mouse|Tropical Getaway|20|Rare,Let's Go Series 1,10,Tropical Getaway,,Mickey Mouse,20,20,Rare,2,,mickey_mouse_20.png,lets_go/letsgo.csv,images/mickey_mouse_20.png
+Let's Go Series 1|Minnie Mouse|Tropical Getaway|21|Common,Let's Go Series 1,10,Tropical Getaway,,Minnie Mouse,21,21,Common,1,,minnie_mouse_21.png,lets_go/letsgo.csv,images/minnie_mouse_21.png
+Let's Go Series 1|Olaf|Tropical Getaway|29|Rare,Let's Go Series 1,10,Tropical Getaway,,Olaf,29,29,Rare,2,,olaf.png,lets_go/letsgo.csv,images/lets_go_series_1_olaf.png
+Let's Go Series 1|Eeyore|Tropical Getaway|36|Ultra Rare,Let's Go Series 1,10,Tropical Getaway,,Eeyore,36,36,Ultra Rare,3,,eeyore.png,lets_go/letsgo.csv,images/lets_go_series_1_eeyore.png
+Let's Go Series 2|Minnie Mouse|Lets Go Around The World|33|Common,Let's Go Series 2,11,Lets Go Around The World,,Minnie Mouse,33,33,Common,1,,minnie_mouse_33.png,lets_go/letsgo.csv,images/minnie_mouse_33.png
+Let's Go Series 2|Ariel|Lets Go Cruise|??|Common,Let's Go Series 2,11,Lets Go Cruise,,Ariel,??,-1,Common,1,,ariel.png,lets_go/letsgo.csv,images/lets_go_series_2_ariel.png
+Let's Go Series 2|Captain Hook|Lets Go Cruise|??|Ultra Rare,Let's Go Series 2,11,Lets Go Cruise,,Captain Hook,??,-1,Ultra Rare,3,,captain_hook.png,lets_go/letsgo.csv,images/captain_hook.png
+Let's Go Series 2|Aurora|Lets Go Cruise|14|Ultra Rare,Let's Go Series 2,11,Lets Go Cruise,,Aurora,14,14,Ultra Rare,3,,aurora.png,lets_go/letsgo.csv,images/lets_go_series_2_aurora.png
+Let's Go Series 2|Nemo|Lets Go Cruise|26|Common,Let's Go Series 2,11,Lets Go Cruise,,Nemo,26,26,Common,1,,nemo.png,lets_go/letsgo.csv,images/lets_go_series_2_nemo.png
+Let's Go Series 2|Bruce|Lets Go Cruise|27|Rare,Let's Go Series 2,11,Lets Go Cruise,,Bruce,27,27,Rare,2,,bruce.png,lets_go/letsgo.csv,images/bruce.png
+Let's Go Series 2|Angel|Lets Go Cruise|29|Rare,Let's Go Series 2,11,Lets Go Cruise,,Angel,29,29,Rare,2,,angel.png,lets_go/letsgo.csv,images/lets_go_series_2_angel.png
+Let's Go Series 2|Daisy Duck|Lets Go Cruise|30|Common,Let's Go Series 2,11,Lets Go Cruise,,Daisy Duck,30,30,Common,1,,daisy_duck_30.png,lets_go/letsgo.csv,images/daisy_duck_30.png
+Let's Go Series 2|Stitch|Lets Go Cruise|32|Common,Let's Go Series 2,11,Lets Go Cruise,,Stitch,32,32,Common,1,,stitch_32.png,lets_go/letsgo.csv,images/stitch_32.png
+Let's Go Series 2|Clarabelle|Lets Go Dude Ranch|??|Rare,Let's Go Series 2,11,Lets Go Dude Ranch,,Clarabelle,??,-1,Rare,2,,clarabelle.png,lets_go/letsgo.csv,images/clarabelle.png
+Let's Go Series 2|Winnie the Pooh|Lets Go Dude Ranch|01|Common,Let's Go Series 2,11,Lets Go Dude Ranch,,Winnie the Pooh,01,1,Common,1,,winnie_the_pooh_01.png,lets_go/letsgo.csv,images/winnie_the_pooh_01.png
+Let's Go Series 2|Jessie|Lets Go Dude Ranch|02|Common,Let's Go Series 2,11,Lets Go Dude Ranch,,Jessie,02,2,Common,1,,jessie.png,lets_go/letsgo.csv,images/lets_go_series_2_jessie.png
+Let's Go Series 2|Tigger|Lets Go Dude Ranch|04|Ultra Rare,Let's Go Series 2,11,Lets Go Dude Ranch,,Tigger,04,4,Ultra Rare,3,,tigger_04.png,lets_go/letsgo.csv,images/tigger_04.png
+Let's Go Series 2|Dale|Lets Go Dude Ranch|05|Common,Let's Go Series 2,11,Lets Go Dude Ranch,,Dale,05,5,Common,1,,dale_05.png,lets_go/letsgo.csv,images/dale_05.png
+Let's Go Series 2|Bullseye|Lets Go Dude Ranch|06|Rare,Let's Go Series 2,11,Lets Go Dude Ranch,,Bullseye,06,6,Rare,2,,bullseye.png,lets_go/letsgo.csv,images/bullseye.png
+Let's Go Series 2|Chip|Lets Go Dude Ranch|07|Rare,Let's Go Series 2,11,Lets Go Dude Ranch,,Chip,07,7,Rare,2,,chip_07.png,lets_go/letsgo.csv,images/chip_07.png
+Let's Go Series 2|Clarice|Lets Go Dude Ranch|08|Ultra Rare,Let's Go Series 2,11,Lets Go Dude Ranch,,Clarice,08,8,Ultra Rare,3,,clarice.png,lets_go/letsgo.csv,images/clarice.png
+Let's Go Series 2|Minnie Mouse|Lets Go Explore|09|Common,Let's Go Series 2,11,Lets Go Explore,,Minnie Mouse,09,9,Common,1,,minnie_mouse_09.png,lets_go/letsgo.csv,images/minnie_mouse_09.png
+Let's Go Series 2|Roo|Lets Go Explore|10|Common,Let's Go Series 2,11,Lets Go Explore,,Roo,10,10,Common,1,,roo.png,lets_go/letsgo.csv,images/roo.png
+Let's Go Series 2|Piglet|Lets Go Explore|11|Rare,Let's Go Series 2,11,Lets Go Explore,,Piglet,11,11,Rare,2,,piglet_11.png,lets_go/letsgo.csv,images/piglet_11.png
+Let's Go Series 2|Mufasa|Lets Go Explore|12|Ultra Rare,Let's Go Series 2,11,Lets Go Explore,,Mufasa,12,12,Ultra Rare,3,,mufasa.png,lets_go/letsgo.csv,images/lets_go_series_2_mufasa.png
+Let's Go Series 2|Mirabel|Lets Go Explore|13|Common,Let's Go Series 2,11,Lets Go Explore,,Mirabel,13,13,Common,1,,mirabel.png,lets_go/letsgo.csv,images/mirabel.png
+Let's Go Series 2|Antonio|Lets Go Explore|14|Rare,Let's Go Series 2,11,Lets Go Explore,,Antonio,14,14,Rare,2,,antonio.png,lets_go/letsgo.csv,images/antonio.png
+Let's Go Series 2|Lenny|Lets Go Explore|15|Rare,Let's Go Series 2,11,Lets Go Explore,,Lenny,15,15,Rare,2,,lenny.png,lets_go/letsgo.csv,images/lenny.png
+Let's Go Series 2|Kermit|Lets Go Explore|16|Ultra Rare,Let's Go Series 2,11,Lets Go Explore,,Kermit,16,16,Ultra Rare,3,,kermit.png,lets_go/letsgo.csv,images/kermit.png
+Let's Go Series 2|Minnie Mouse|Lets Go International Getaway||Ultra Rare,Let's Go Series 2,11,Lets Go International Getaway,,Minnie Mouse,,-1,Ultra Rare,3,,minnie_mouse_lets_go_international_getaway.png,lets_go/letsgo.csv,images/minnie_mouse_lets_go_international_getaway.png
+Let's Go Series 2|Panda Mei|Lets Go International Getaway||Rare,Let's Go Series 2,11,Lets Go International Getaway,,Panda Mei,,-1,Rare,2,,panda_mei.png,lets_go/letsgo.csv,images/panda_mei.png
+Let's Go Series 2|Mickey Mouse|Lets Go International Getaway|17|Common,Let's Go Series 2,11,Lets Go International Getaway,,Mickey Mouse,17,17,Common,1,,mickey_mouse_17.png,lets_go/letsgo.csv,images/mickey_mouse_17.png
+Let's Go Series 2|Olaf|Lets Go International Getaway|18|Common,Let's Go Series 2,11,Lets Go International Getaway,,Olaf,18,18,Common,1,,olaf_18.png,lets_go/letsgo.csv,images/olaf_18.png
+Let's Go Series 2|Miss Piggy|Lets Go International Getaway|20|Rare,Let's Go Series 2,11,Lets Go International Getaway,,Miss Piggy,20,20,Rare,2,,miss_piggy.png,lets_go/letsgo.csv,images/miss_piggy.png
+Let's Go Series 2|Baymax|Lets Go International Getaway|21|Common,Let's Go Series 2,11,Lets Go International Getaway,,Baymax,21,21,Common,1,,baymax.png,lets_go/letsgo.csv,images/baymax.png
+Let's Go Series 2|Louis|Lets Go International Getaway|22|Rare,Let's Go Series 2,11,Lets Go International Getaway,,Louis,22,22,Rare,2,,louis.png,lets_go/letsgo.csv,images/louis.png
+Let's Go Series 2|Jose Carloca|Lets Go International Getaway|24|Common,Let's Go Series 2,11,Lets Go International Getaway,,Jose Carloca,24,24,Common,1,,jose_carloca.png,lets_go/letsgo.csv,images/jose_carloca.png
+Let's Go Series 2|Snow White|Lets Go Round The World|34|Common,Let's Go Series 2,11,Lets Go Round The World,,Snow White,34,34,Common,1,,snow_white.png,lets_go/letsgo.csv,images/lets_go_series_2_snow_white.png
+Let's Go Series 2|Mickey Mouse|Lets Go Round The World|35|Rare,Let's Go Series 2,11,Lets Go Round The World,,Mickey Mouse,35,35,Rare,2,,mickey_mouse_35.png,lets_go/letsgo.csv,images/mickey_mouse_35.png
+Let's Go Series 2|Jumba|Lets Go Round The World|36|Rare,Let's Go Series 2,11,Lets Go Round The World,,Jumba,36,36,Rare,2,,jumba.png,lets_go/letsgo.csv,images/jumba.png
+Let's Go Series 2|Genie|Lets Go Round The World|37|Rare,Let's Go Series 2,11,Lets Go Round The World,,Genie,37,37,Rare,2,,genie_37.png,lets_go/letsgo.csv,images/genie_37.png
+Let's Go Series 2|Pleakley|Lets Go Round The World|38|Common,Let's Go Series 2,11,Lets Go Round The World,,Pleakley,38,38,Common,1,,pleakley.png,lets_go/letsgo.csv,images/pleakley.png
+Let's Go Series 2|Panchito|Lets Go Round The World|39|Rare,Let's Go Series 2,11,Lets Go Round The World,,Panchito,39,39,Rare,2,,panchito.png,lets_go/letsgo.csv,images/panchito.png
+Let's Go Series 2|Donald Duck|Lets Go Round The World|40|Ultra Rare,Let's Go Series 2,11,Lets Go Round The World,,Donald Duck,40,40,Ultra Rare,3,,donald_duck_40.png,lets_go/letsgo.csv,images/donald_duck_40.png
